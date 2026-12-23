@@ -8,6 +8,7 @@
 <meta property="og:type" content="website"><meta property="og:locale" content="vi_VN"><meta property="og:title" content="Luyện tập Vật lý 12">
 <meta property="og:description" content="374 câu trắc nghiệm có lời giải, luyện theo bài, theo chương và thi thử tốt nghiệp.">
 <meta property="og:url" content="https://mongvanminh2005-blip.github.io/vat-ly-12/"><meta property="og:image" content="https://mongvanminh2005-blip.github.io/vat-ly-12/og.png">
+<script>try{const t=JSON.parse(localStorage.getItem('vl12-nen'));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='36' fill='%231238c9'/%3E%3Cpath d='M45 165V95a55 55 0 0 1 55-55v34a21 21 0 0 0-21 21v70z' fill='%23e8331f'/%3E%3Cpath d='M155 165V95a55 55 0 0 0-55-55v34a21 21 0 0 1 21 21v70z' fill='%23bfe3ff'/%3E%3Cpath d='M45 135h34v30H45zM121 135h34v30h-34z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
@@ -32,11 +33,11 @@ button:hover,.nut:hover{border-color:var(--ink)}button:disabled{cursor:default}:
 .dau{background:var(--bf);color:#fff}.dau .w{display:flex;align-items:stretch;gap:1rem;height:3rem}.dau a{color:#fff;text-decoration:none;display:flex;align-items:center;white-space:nowrap}
 .dau .ten{font-size:1.2rem;font-weight:800}
 nav{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:auto}nav a{flex:none;font-weight:600;padding:0 clamp(.55rem,1.1vw,1rem);border-block:4px solid transparent}nav a:hover{background:#0003}nav a[aria-current]{border-bottom-color:#fff}
-.dau a:focus-visible{outline-color:#fff;outline-offset:-4px}.thi .dau,.thi footer{display:none}
-@media(max-width:560px){.dau .ten{display:none}nav{margin:0 -.3rem;width:calc(100% + .6rem);justify-content:space-between}nav a{padding:0 .24rem;font-size:.88rem}}
+.dau :focus-visible{outline-color:#fff;outline-offset:-4px}#nen1{background:none;border:0;color:#fff;padding:0 .5rem;margin-left:-.6rem;display:grid;place-items:center}#nen1:hover{background:#0003}.thi .dau,.thi footer{display:none}
+@media(max-width:560px){.dau .ten,#nen1{display:none}nav{margin:0 -.3rem;width:calc(100% + .6rem);justify-content:space-between}nav a{padding:0 .24rem;font-size:.88rem}}
 </style>
 <header class="dau"><div class="w"><a class="ten" href="#" data-go="">Vật lý 12</a>
-<nav aria-label="Mục chính"><a href="#" data-go="">Theo bài</a><a href="#de-chuong" data-go="de-chuong">Theo chương</a><a href="#thi-thu" data-go="thi-thu">Thi thử</a><a href="#cau-sai" data-go="cau-sai">Câu sai</a><a href="#ket-qua" data-go="ket-qua">Kết quả</a></nav></div></header>
+<nav aria-label="Mục chính"><a href="#" data-go="">Theo bài</a><a href="#de-chuong" data-go="de-chuong">Theo chương</a><a href="#thi-thu" data-go="thi-thu">Thi thử</a><a href="#cau-sai" data-go="cau-sai">Câu sai</a><a href="#ket-qua" data-go="ket-qua">Kết quả</a></nav><button id="nen1" data-nen hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button></div></header>
 
 <main id="home" class="w">
 <style>
@@ -95,7 +96,7 @@ nav{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:auto}nav a{fle
 .seg{display:flex}.seg button{border-radius:0}.seg button:first-child{border-radius:8px 0 0 8px;border-right:0}.seg button:last-child{border-radius:0 8px 8px 0}.ht{display:flex;gap:.5rem}#nutht,#mobang{display:none}
 .luoi{display:grid;grid-template-columns:minmax(0,1fr) 15.5rem;gap:1.7rem;align-items:start;padding-block:.5rem 2.5rem}#tenbai{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ds{container-type:inline-size}.pdau{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .9em;padding:.55em 0 .4em}.pdau h2{font-size:1.1em}article+.pdau{padding-top:1.3em}
-article{border-top:1px solid var(--line);padding:.45em 0 1em;scroll-margin-top:3.6rem}.cd{display:flex;align-items:center;gap:.7em;min-height:2.1em}.cd b{font-weight:800;color:var(--blue);font-size:1.03em}.cd small{font-size:.86em;color:var(--mut)}.cd button{margin-left:auto;border-color:transparent;background:none;font-size:.87em;font-weight:500;color:var(--mut);padding:.1em .7em;min-height:2.2em}.cd [aria-pressed=true]{color:var(--red);font-weight:600}
+article{border-top:1px solid var(--line);padding:.45em 0 1em;scroll-margin-top:3.6rem}.cd{display:flex;align-items:center;gap:.7em;min-height:2.1em}.cd b{font-weight:800;color:var(--blue);font-size:1.03em}.cd small{font-size:.86em;color:var(--mut)}.cn{margin-left:auto;display:flex;flex:none}.cd button{border-color:transparent;background:none;font-size:.87em;font-weight:500;color:var(--mut);padding:.1em .7em;min-height:2.2em}.cd [aria-pressed=true]{color:var(--red);font-weight:600}.cd [data-xem]{color:var(--blue);font-weight:600}.cd button:hover{border-color:var(--line)}
 .than{display:grid;grid-template-columns:minmax(0,1fr);gap:.55em 1.7em;align-items:start}.de{font-size:1.04em;line-height:1.55;max-width:82ch}.hinh{display:block;width:100%;max-width:23em;background:var(--soft);border-radius:10px}.hinh text{fill:var(--ink);font:14px "Be Vietnam Pro",sans-serif}
 .pa{display:grid;gap:.45em}.pa button{font-size:1em;display:grid;grid-template-columns:1.95em minmax(0,1fr) auto;align-items:center;gap:.65em;text-align:left;font-weight:400;padding:.3em .8em .3em .45em;min-height:2.7em;line-height:1.35}.pa button>b{width:1.95em;height:1.95em;border-radius:50%;border:1.5px solid var(--mut);display:grid;place-items:center;font-size:1em}
 .pa .chon{border-color:var(--bf);background:var(--soft)}.pa .chon>b{background:var(--bf);border-color:var(--bf);color:#fff}.pa .d{border-color:var(--ok);background:var(--oks)}.pa .d>b{background:#08733a;border-color:#08733a;color:#fff}.pa .s{border-color:var(--red);background:var(--nos)}.pa .s>b{background:#c9200e;border-color:#c9200e;color:#fff}.pa em{font-style:normal;font-weight:600;font-size:.87em}
@@ -106,8 +107,8 @@ article{border-top:1px solid var(--line);padding:.45em 0 1em;scroll-margin-top:3
 @container (min-width:800px){.than:not(.h) .n4{grid-template-columns:repeat(4,minmax(0,1fr))}.than:not(.h) .n4 em{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 .y{border-top:1px solid var(--line);padding:.35em 0;display:grid;grid-template-columns:1.4em minmax(0,1fr) auto;gap:.25em .6em;align-items:center}.y .hai{flex-wrap:nowrap;gap:.35em}.y button{font-size:.95em;min-height:2.3em;padding:.15em .85em}.y .chon{background:var(--ink);color:var(--bg);border-color:var(--ink)}.y .g{grid-column:2/4;font-size:.95em;border-radius:8px;padding:.35em .75em;overflow-x:auto}.g b{font-weight:600}
 @container (max-width:469px){.y .hai{grid-column:2/4}.y .hai button{flex:1}}
-.tl{display:flex;flex-wrap:wrap;gap:.6em;align-items:center}.tl input{width:7.5em;height:2.6em;border:1.5px solid var(--mut);border-radius:8px;background:var(--bg);padding:0 .75em;font-size:1.1em;font-weight:600}.tl button,.xem{font-size:1em}
-.giai{margin-top:.6em;border-radius:10px;padding:.55em .95em;overflow-x:auto;overflow-y:hidden}.giai:focus{outline:none}.giai small{display:block;margin-top:.3em;color:var(--mut)}.dk{background:var(--oks)}.sk{background:var(--nos)}.xem{margin-top:.6em;min-height:2.3em;font-size:.93em}
+.tl{display:flex;flex-wrap:wrap;gap:.6em;align-items:center}.tl input{width:7.5em;height:2.6em;border:1.5px solid var(--mut);border-radius:8px;background:var(--bg);padding:0 .75em;font-size:1.1em;font-weight:600}.tl button{font-size:1em}
+.giai{margin-top:.6em;border-radius:10px;padding:.55em .95em;overflow-x:auto;overflow-y:hidden}.giai:focus{outline:none}.giai small{display:block;margin-top:.3em;color:var(--mut)}.dk{background:var(--oks)}.sk{background:var(--nos)}
 .loc article.dung{display:none}.ph{display:none;font-weight:600}.mot .ph{display:inline}.mot .pdau,.mot article:not(.nay),.mot .cuoi{display:none}.mot article{border-top:0}
 .chuyen{display:none}.mot .chuyen{display:flex;justify-content:space-between;align-items:center;gap:.6rem;position:sticky;bottom:0;background:var(--bg);border-top:1.5px solid var(--line);padding-block:.5rem;margin-top:.4rem;font-weight:600}.chuyen button:disabled{opacity:.4}.cuoi{border-top:1px solid var(--line);padding-top:1rem}
 #phieu{position:sticky;top:3.7rem;border:1.5px solid var(--line);border-radius:12px;padding:.75rem .85rem;max-height:calc(100vh - 4.4rem);overflow:auto;background:var(--bg)}#dem1{font-weight:600}#dong{display:none}
@@ -121,7 +122,7 @@ dialog{border:0;border-radius:14px;padding:1.3rem;max-width:min(27rem,calc(100vw
 </style>
 <div class="tb"><div class="w"><button id="thoat" aria-label="Thoát về danh sách bài">‹<span class="chuo"> Thoát</span></button><span id="ten2" aria-hidden="true"></span>
 <button id="nutht" aria-expanded="false" aria-controls="ht" aria-label="Cách hiển thị">Aa</button>
-<div class="ht" id="ht" role="group" aria-label="Cách hiển thị"><span class="seg"><button data-xk="het">Cả đề</button><button data-xk="mot">Từng câu</button></span><span class="seg"><button data-chu="-1" aria-label="Chữ nhỏ hơn">A−</button><button data-chu="1" aria-label="Chữ to hơn">A+</button></span><button id="fs">Toàn màn hình</button></div>
+<div class="ht" id="ht" role="group" aria-label="Cách hiển thị"><span class="seg"><button data-xk="het">Cả đề</button><button data-xk="mot">Từng câu</button></span><span class="seg"><button data-chu="-1" aria-label="Chữ nhỏ hơn">A−</button><button data-chu="1" aria-label="Chữ to hơn">A+</button></span><button id="nen2" data-nen hidden></button><button id="fs">Toàn màn hình</button></div>
 <span class="gio" id="gio" role="timer" aria-label="Thời gian còn lại"></span><button id="mobang"></button><button class="tr" data-nop></button></div></div>
 <div class="w luoi"><div><h1 id="tenbai"></h1><div id="kq"></div><div id="ds"></div>
 <div class="cuoi"><button class="pri" data-nop></button></div>
@@ -294,7 +295,7 @@ function veCau(i) {
   if (q.loai === 'tl') t = `<div class="tl"><label for="nhap${i}">Đáp số</label><input id="nhap${i}" data-nhap inputmode="text" maxlength="4" autocomplete="off" value="${esc(a ?? '')}" ${khoa}><span>${esc(q.dv)}</span>${luyen && !h ? `<button class="pri" data-kt>Kiểm tra</button>` : ''}</div>`;
   const bai = /^bai-/.test(P.k || '') && !BAI_TONG_HOP.includes(+P.k.slice(4)) ? '' : `<small>Bài ${q.bai}. ${esc(BAI[q.bai - 1][2])}</small>`;
   const kl = !h ? '' : q.loai === 'ds' ? (bai && `<p class="nhan">${bai}</p>`) : `<div class="giai ${d ? 'dk' : 'sk'}" tabindex="-1"><b class="${d ? 'ok' : 'no'}">${d ? 'Đúng rồi.' : (daLam(c) ? 'Chưa đúng.' : 'Bạn chưa trả lời.') + (q.loai === 'tn' ? ` Đáp án đúng là ${'ABCD'[c.h.indexOf(0)]}.` : ` Đáp số: ${esc(q.ds)} ${esc(q.dv)}.`)}</b><p>${F(q.giai)}</p>${bai}</div>`;
-  return `<article id="c${i}" data-i="${i}" class="${h ? (d ? 'dung' : 'chua') : ''} ${i === P.i ? 'nay' : ''}"><div class="cd"><span class="ph">${PHAN[q.loai].split('.')[0]}</span><b>Câu ${stt[i]}</b>${q.muc && (luyen || h) ? `<small>${MUC[q.muc]}</small>` : ''}${P.xong ? '' : `<button id="b${i}-dd" data-dd aria-pressed="${!!P.co[q.id]}">${P.co[q.id] ? 'Đã đánh dấu' : 'Đánh dấu'}</button>`}</div><div class="than ${q.hinh ? 'h' : ''} ${q.loai === 'ds' ? 'ss' : ''}"><p class="de">${F(q.de)}</p>${q.hinh ? HINH[q.hinh]() : ''}${t}</div>${kl}${luyen && !h ? `<button class="xem" data-xem>Xem lời giải</button>` : ''}</article>`;
+  return `<article id="c${i}" data-i="${i}" class="${h ? (d ? 'dung' : 'chua') : ''} ${i === P.i ? 'nay' : ''}"><div class="cd"><span class="ph">${PHAN[q.loai].split('.')[0]}</span><b>Câu ${stt[i]}</b>${q.muc && (luyen || h) ? `<small>${MUC[q.muc]}</small>` : ''}<span class="cn">${luyen && !h ? '<button data-xem>Xem lời giải</button>' : ''}${P.xong ? '' : `<button id="b${i}-dd" data-dd aria-pressed="${!!P.co[q.id]}">${P.co[q.id] ? 'Đã đánh dấu' : 'Đánh dấu'}</button>`}</span></div><div class="than ${q.hinh ? 'h' : ''} ${q.loai === 'ds' ? 'ss' : ''}"><p class="de">${F(q.de)}</p>${q.hinh ? HINH[q.hinh]() : ''}${t}</div>${kl}</article>`;
 }
 function doiCau(i) { const f = document.activeElement?.id; $('#c' + i).outerHTML = veCau(i); (document.getElementById(f) || $('#c' + i + ' .giai'))?.focus({preventScroll: true}); veO(); luuBai(); }
 function veO() {
@@ -395,6 +396,7 @@ document.addEventListener('click', e => {
   if (id === 'nutht') { const m = $('#ht').classList.toggle('mo'); return b.setAttribute('aria-expanded', m); }
   if (d.xk) { const mot = d.xk === 'mot'; if (mot !== tungCau) { if (mot) P.i = Math.max(0, $$('#ds article').findIndex(a => a.getBoundingClientRect().bottom > 90)); tungCau = mot; ghi('vl12-xem', d.xk); veNhin(); den(P.i); } return; }
   if (d.chu) { chu12 = Math.min(CO_CHU.length - 1, Math.max(0, chu12 + +d.chu)); ghi('vl12-chu', chu12); return veNhin(); }
+  if ('nen' in d) { const t = nenNay() === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; ghi('vl12-nen', t); return veNen(); }
   if (id === 'fs') return (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => { b.textContent = 'Không mở được ở đây'; });
   if (id === 'ct' || id === 'cs') { const v = dsHien(), j = v[v.indexOf(P.i) + (id === 'cs' ? 1 : -1)]; return j != null && den(j); }
   if (id === 'mobang') return $('#phieu').classList.add('mo');
@@ -419,6 +421,9 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') $('#cs').click(); else if (e.key === 'ArrowLeft') $('#ct').click();
   else { const k = 'abcd'.indexOf(e.key.toLowerCase()); if (k >= 0 && e.key.length === 1) $$('#ds .nay .pa button')[k]?.click(); }
 });
+const nenNay = () => document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+const veNen = () => $$('[data-nen]').forEach(b => { const t = nenNay() === 'dark' ? 'Nền sáng' : 'Nền tối'; b.hidden = !!window.claude; b.setAttribute('aria-label', 'Chuyển sang ' + t.toLowerCase()); b.title = t; if (b.id === 'nen2') b.textContent = t; });
+veNen();
 $('#fs').hidden = !document.fullscreenEnabled;
 document.addEventListener('fullscreenchange', () => $('#fs').textContent = document.fullscreenElement ? 'Thu nhỏ lại' : 'Toàn màn hình');
 
