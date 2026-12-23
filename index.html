@@ -3,11 +3,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Luyện tập Vật lý 12</title>
 <meta name="claude:search" content="Trang luyện tập và thi thử trắc nghiệm Vật lý 12 theo 25 bài sách Kết nối tri thức, kiểu trang thi online. Người học chọn chương ở cột trái, chọn bài rồi bấm Luyện tập (thấy đáp án ngay) hoặc Thi thật (tính giờ, nộp bài mới thấy đáp án). Khi làm bài, câu đang làm luôn nằm giữa màn hình, câu trên và câu dưới mờ dịu; thanh xanh ở trên có đồng hồ và nút nộp bài, thanh dưới để chuyển câu, phiếu trả lời bên phải. Có đề theo chương, 10 đề thi thử, câu làm sai và bảng kết quả.">
-<meta name="description" content="Luyện trắc nghiệm Vật lý 12 theo từng bài, từng chương và thi thử tốt nghiệp. 374 câu có đáp án và lời giải, theo chương trình mới.">
+<meta name="description" content="Luyện trắc nghiệm Vật lý 12 theo từng bài, từng chương và thi thử tốt nghiệp. 630 câu có đáp án và lời giải, theo chương trình mới.">
 <meta name="theme-color" content="#1238c9">
 <meta property="og:type" content="website"><meta property="og:locale" content="vi_VN"><meta property="og:title" content="Luyện tập Vật lý 12">
-<meta property="og:description" content="374 câu trắc nghiệm có lời giải, luyện theo bài, theo chương và thi thử tốt nghiệp.">
-<meta property="og:url" content="https://mongvanminh2005-blip.github.io/vat-ly-12/"><meta property="og:image" content="https://mongvanminh2005-blip.github.io/vat-ly-12/og.png">
+<meta property="og:description" content="630 câu trắc nghiệm có lời giải, luyện theo bài, theo chương và thi thử tốt nghiệp.">
+<meta property="og:url" content="https://mongvanminh2005-blip.github.io/vat-ly-12/"><meta property="og:image" content="https://mongvanminh2005-blip.github.io/vat-ly-12/og.png?v=2">
 <script>try{const t=JSON.parse(localStorage.getItem('vl12-nen'));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='36' fill='%231238c9'/%3E%3Cpath d='M45 165V95a55 55 0 0 1 55-55v34a21 21 0 0 0-21 21v70z' fill='%23e8331f'/%3E%3Cpath d='M155 165V95a55 55 0 0 0-55-55v34a21 21 0 0 1 21 21v70z' fill='%23bfe3ff'/%3E%3Cpath d='M45 135h34v30H45zM121 135h34v30h-34z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
@@ -66,7 +66,7 @@ nav{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:auto}nav a{fle
 <div class="l3">
 <div class="tabs" id="tabs" role="tablist" aria-label="Chọn chương"></div>
 <section class="hop" id="chuongs" role="tabpanel"></section>
-<aside><section class="the x"><h2>Thi thử tốt nghiệp</h2><p>10 đề, mỗi đề 28 câu trong 50 phút, theo cấu trúc đề thi của Bộ.</p><a class="nut" href="#thi-thu" data-go="thi-thu">Chọn đề thi</a></section>
+<aside><section class="the x"><h2>Thi thử tốt nghiệp</h2><p>20 đề, mỗi đề 28 câu trong 50 phút, theo cấu trúc đề thi của Bộ.</p><a class="nut" href="#thi-thu" data-go="thi-thu">Chọn đề thi</a></section>
 <section class="the" id="onsai"></section></aside>
 </div>
 </main>
@@ -168,7 +168,7 @@ dialog{border:0;border-radius:14px;padding:1.3rem;max-width:min(27rem,calc(100vw
 <footer><div class="w">Câu hỏi tự biên soạn theo Chương trình GDPT 2018 môn Vật lí. Tên bài theo sách Vật lí 12, bộ Kết nối tri thức với cuộc sống.</div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
-<script src="bank.js?v=1"></script><script src="bank2.js?v=1"></script><script src="bank3.js?v=1"></script><script src="de.js?v=1"></script>
+<script src="bank.js?v=1"></script><script src="bank2.js?v=1"></script><script src="bank3.js?v=1"></script><script src="bank4.js?v=1"></script><script src="de.js?v=2"></script>
 <script>
 {
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -312,13 +312,15 @@ if (coTk) { addEventListener('online', henDb); document.addEventListener('visibi
 /* ---------- Tạo đề ---------- */
 const theoMuc = ids => ids.sort((a, b) => NAC[Q[a].muc] - NAC[Q[b].muc]);
 const kho = (l, f) => ALL.filter(q => q.loai === l && f(q)).map(q => q.id), rut = (l, f, n) => tron(kho(l, f)).slice(0, n);
+// mỗi lượt luyện một bài: câu chưa làm trước, rồi câu từng làm sai, rồi câu làm đã lâu
+const luot = (l, f, n) => tron(kho(l, f)).sort((a, b) => { const g = i => !S.q[i] ? 0 : S.q[i].d ? 2 : 1; return g(a) - g(b) || (S.q[a]?.t || 0) - (S.q[b]?.t || 0); }).slice(0, n);
 const saiCua = ch => ALL.filter(q => (!ch || q.ch === ch) && S.q[q.id] && !S.q[q.id].d);
 function taoDe(k, m) {
   const [a, b, c] = k.split('-');
   if (a === 'bai') {
     const n = +b, [, ch, t] = BAI[n - 1], ten = `Bài ${n}. ${t}`, f = q => q.bai === n, g = q => q.ch === ch;
     if (BAI_TONG_HOP.includes(n)) return {ten, phut: 35, ids: [...rut('tn', q => g(q) && q.muc === 'TH', 4), ...rut('tn', q => g(q) && q.muc === 'VD', 6), ...rut('ds', g, 2), ...rut('tl', g, 4)]};
-    return m === 'thi' ? {ten, phut: 20, ids: [...theoMuc(rut('tn', f, 8)), ...rut('ds', f, 1), ...rut('tl', f, 2)]} : {ten, ids: [...theoMuc(kho('tn', f)), ...kho('ds', f), ...kho('tl', f)]};
+    return m === 'thi' ? {ten, phut: 20, ids: [...theoMuc(rut('tn', f, 8)), ...rut('ds', f, 1), ...rut('tl', f, 2)]} : {ten, ids: [...theoMuc(luot('tn', f, 13)), ...luot('ds', f, 3), ...luot('tl', f, 4)]};
   }
   if (a === 'chuong') return {ten: `Chương ${LA[CH.indexOf(b)]}. ${CHAPS[b].ten}: đề số ${c}`, phut: 50, ids: DE_CHUONG[b][c - 1]};
   if (a === 'de') return {ten: `Đề thi thử số ${b}`, phut: 50, ids: DE_TONG[b - 1]};
@@ -351,7 +353,7 @@ const laDe = k => { const m = /^(?:bai-(\d+)|de-(\d+)|chuong-(\w+)-(\d+)|ngau)$/
 let cho = null;
 function trangTruoc(k) { // mỗi bài, mỗi đề có đường link riêng: #bai-5, #de-3, #chuong-khi-2
   const thi = taoDe(k, 'thi'), lt = k === 'ngau' ? thi : taoDe(k, 'luyen'); cho = {k, thi, lt}; man('truoc');
-  $('#tng').textContent = NGUON(k)[1]; $('#tten').textContent = thi.ten; $('#tthi').textContent = `${thi.ids.length} câu, ${thi.phut} phút`; $('#tluyen').textContent = `${lt.ids.length} câu`;
+  $('#tng').textContent = NGUON(k)[1]; $('#tten').textContent = thi.ten; $('#tthi').textContent = `${thi.ids.length} câu, ${thi.phut} phút`; const mb = /^bai-(\d+)$/.exec(k), tb = mb ? kho('tn', q => q.bai === +mb[1]).length + kho('ds', q => q.bai === +mb[1]).length + kho('tl', q => q.bai === +mb[1]).length : 0; $('#tluyen').textContent = `${lt.ids.length} câu mỗi lượt`.slice(0, tb > lt.ids.length ? 99 : `${lt.ids.length} câu`.length) + (tb > lt.ids.length ? `, trong ${tb} câu` : '');
   $('#tlink').hidden = !!window.claude || k === 'ngau'; $('#tlink').textContent = 'Sao chép link bài này';
 }
 
@@ -463,7 +465,7 @@ function veKq() {
   if (!P.xong) return $('#kq').innerHTML = ''; const x = xet(), sai = P.cau.filter(c => !dung(Q[c.id])).length, ke = keTiep(P.k || ''), s = Math.round((P.kt - P.bd) / 1000);
   const hg = Object.keys(PHAN).map(l => { const a = x.filter(c => Q[c.id].loai === l); return a.length ? `<tr><td>${PHAN[l]}</td><td>${a.filter(c => dung(Q[c.id])).length}/${a.length} câu đúng</td></tr>` : ''; }).join('');
   const on = P.kq.sd < x.length * .8 && sai, cu = P.kq.cu, hon = cu != null && P.kq.diem > cu ? `Cao hơn lần tốt nhất trước đây ${so(P.kq.diem - cu)} điểm` : cu != null && P.kq.diem < cu ? `Lần tốt nhất của bạn: ${so(cu)}` : '';
-  const nut = [sai ? `<button id="lamsai" class="${on ? 'pri' : ''}">Luyện lại ${sai} câu chưa đúng</button><button id="loc">Chỉ xem câu chưa đúng</button>` : '', P.k && !P.k.startsWith('cau') ? `<button data-bd="${P.k}" data-m="${P.mode}">Làm lại</button>` : ''], sau = ke ? `<button class="${on ? '' : 'pri'}" data-bd="${ke[0]}" data-m="${P.mode}">${ke[1]}</button>` : '';
+  const nut = [sai ? `<button id="lamsai" class="${on ? 'pri' : ''}">Luyện lại ${sai} câu chưa đúng</button><button id="loc">Chỉ xem câu chưa đúng</button>` : '', P.k && !P.k.startsWith('cau') ? `<button data-bd="${P.k}" data-m="${P.mode}">${/^bai/.test(P.k) ? (P.mode === 'thi' ? 'Thi lượt khác' : 'Luyện lượt khác') : 'Làm lại'}</button>` : ''], sau = ke ? `<button class="${on ? '' : 'pri'}" data-bd="${ke[0]}" data-m="${P.mode}">${ke[1]}</button>` : '';
   $('#kq').innerHTML = `<div class="dl"><strong>${so(P.kq.diem)}</strong><br>điểm, thang 10${hon ? `<small>${hon}</small>` : ''}</div><table>${hg || '<tr><td>Bạn chưa làm câu nào.</td></tr>'}${P.mode === 'thi' ? `<tr><td>Thời gian làm bài</td><td>${s / 60 | 0} phút ${s % 60} giây</td></tr>` : ''}</table><div class="hai">${on ? nut.join('') + sau : sau + nut.join('')}</div>${coTk && !tk ? '<p class="hai mut">Kết quả đang chỉ lưu trên máy này. <button class="lk" data-go="tai-khoan" data-kieu="moi">Tạo tài khoản để giữ lại</button></p>' : ''}`;
 }
 function xemCau(i) { const q = Q[P.cau[i].id]; P.xem[q.id] = 1; ghiCau(q); luu(); }

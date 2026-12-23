@@ -9,14 +9,14 @@ Web tĩnh (HTML, CSS, JavaScript thuần), chạy trên GitHub Pages, không c�
 | Tệp | Nội dung |
 |---|---|
 | `index.html` | Toàn bộ giao diện và cách chấm điểm |
-| `bank.js`, `bank2.js`, `bank3.js` | Kho câu hỏi, viết dạng văn bản |
-| `de.js` | Các đề cố định: 10 đề thi thử, 3 đề mỗi chương |
-| `ghep-de.js` | Ghép lại `de.js` từ kho câu hỏi |
+| `bank.js`, `bank2.js`, `bank3.js`, `bank4.js` | Kho câu hỏi, viết dạng văn bản |
+| `de.js` | Các đề cố định: 20 đề thi thử, 5 đề mỗi chương |
+| `ghep-de.js` | Ghép thêm đề vào `de.js`, giữ nguyên đề đã có. Tăng `SO_DE`, `SO_CHUONG` rồi chạy `node ghep-de.js` |
 | `og.png` | Ảnh hiện ra khi chia sẻ link |
 
 ## Thêm câu hỏi
 
-Thêm vào **cuối** tệp `bank3.js`, trước dòng `` `); ``. Không chèn vào giữa, vì mã câu tính theo thứ tự và kết quả đã lưu sẽ bị lệch.
+Thêm vào **cuối** tệp `bank4.js`, trước dòng `` `); ``. Không chèn vào giữa, vì mã câu tính theo thứ tự và kết quả đã lưu sẽ bị lệch.
 
 ```
 === 5
@@ -38,7 +38,7 @@ S ý sai | giải thích
 
 `=== 5` nghĩa là các câu bên dưới thuộc Bài 5. Đáp số trả lời ngắn dài tối đa 4 kí tự.
 
-Câu mới tự có mặt trong phần luyện theo bài. Muốn đưa vào các đề cố định thì chạy `node ghep-de.js` (các đề sẽ được ghép lại), hoặc sửa tay `de.js`.
+Câu mới tự có mặt trong phần luyện theo bài. Muốn có thêm đề cố định thì tăng `SO_DE`, `SO_CHUONG` trong `ghep-de.js` rồi chạy `node ghep-de.js` (đề đã có được giữ nguyên), hoặc sửa tay `de.js`.
 
 Sau khi sửa tệp `.js`, tăng số `?v=` của tệp đó trong `index.html` để trình duyệt tải bản mới.
 
