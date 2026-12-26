@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
 <style>
-.xt :is(.dau,.tb,.chuyen,#phieu,#ben,.pdau,footer,.cn,#tiepo){display:none!important}.xt .cot{min-height:0}.xt #lam{min-height:0;background:transparent}.xt .luoi{grid-template-columns:minmax(0,1fr);padding:4px}.xt article{margin:0}
+.xt :is(.dau,.tb,.chuyen,#phieu,#ben,.pdau,footer,.cn,#tiepo){display:none!important}.xt .cot{min-height:0}.xt{background:var(--nen2)}.xt #lam{min-height:0;background:transparent}.xt .luoi{grid-template-columns:minmax(0,1fr);padding:4px}.xt article{margin:0}
 /* Khung nhìn: cỡ chữ gốc theo bề rộng màn hình, mọi kích thước tính theo rem/em nên cả trang co giãn cùng nhau.
    Đích: 1280×631 thấy trọn danh sách bài của một chương; khung hẹp 560–960px vẫn một dòng một bài. */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0a1024);--ink:light-dark(#0b1230,#eef2ff);--mut:light-dark(#4d5674,#a9b3d3);--line:light-dark(#d3daeb,#2c3860);--soft:light-dark(#eef4ff,#141d3d);--blue:light-dark(#1238c9,#8fb0ff);--red:light-dark(#c9200e,#ff8a78);--ok:light-dark(#08733a,#63d694);--oks:light-dark(#e5f6eb,#0f2c22);--nos:light-dark(#fdeae7,#38181c);--nen2:light-dark(#e8effc,#060a18);--the:light-dark(#fff,#121b3a);--chon:light-dark(#e6eeff,#1f2e63);--bf:#1238c9}
@@ -663,7 +663,7 @@ const hopLe = p => p?.cau?.length && p.cau.every(c => Q[c.id]) ? {xem: {}, co: {
 function xemTruoc() { // nhận một câu từ trang quản trị, hiện đúng như học sinh thấy
   document.body.classList.add('xt'); tuGiua = false; tungCau = false; phimTat = false; chu12 = 1; const cao = () => parent.postMessage({viec: 'cao', cao: $('#c0')?.offsetHeight || 0}, location.origin);
   addEventListener('message', e => {
-    if (e.origin !== location.origin || e.source !== parent || e.data?.viec !== 'xem') return; const q = Q.xem = {...e.data.q, id: 'xem'}; delete q.r;
+    if (e.origin !== location.origin || e.source !== parent || e.data?.viec !== 'xem') return; const q = Q.xem = {...e.data.q, id: 'xem'}; delete q.r; if (/^(dark|light)$/.test(e.data.nen)) document.documentElement.dataset.theme = e.data.nen;
     try { P = {k: 'bai-0', ten: 'Xem trước', mode: 'luyen', cau: [{id: 'xem', h: [0, 1, 2, 3]}], i: 0, tl: {}, xem: {}, co: {}, bd: Date.now()}; if (e.data.giai) { P.xem.xem = 1; P.tl.xem = q.loai === 'tn' ? 0 : q.loai === 'ds' ? q.y.map(y => y.d) : q.ds; } trangLam(); scrollTo(0, 0); cao(); setTimeout(cao, 400); } catch (x) { parent.postMessage({viec: 'hong'}, location.origin); }
   });
   parent.postMessage({viec: 'san-sang'}, location.origin);

@@ -6,6 +6,7 @@ Các trang khác trong kho này:
 
 - Luyện tập Toán 10, thư mục `toan-10`: https://mongvanminh2005-blip.github.io/tai-lieu-THPT/toan-10/
 - Luyện tập Vật lý 10, thư mục `vat-ly-10`: https://mongvanminh2005-blip.github.io/tai-lieu-THPT/vat-ly-10/
+- Trang quản trị, thư mục `quan-tri`: https://mongvanminh2005-blip.github.io/tai-lieu-THPT/quan-tri/. Chỉ tài khoản có trong bảng `lt_quan_tri` dùng được.
 
 Web tĩnh (HTML, CSS, JavaScript thuần), chạy trên GitHub Pages.
 
