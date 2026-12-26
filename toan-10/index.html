@@ -7,12 +7,13 @@
 <meta name="theme-color" content="#1238c9">
 <meta property="og:type" content="website"><meta property="og:locale" content="vi_VN"><meta property="og:title" content="Luyện tập Toán 10">
 <meta property="og:description" content="759 câu trắc nghiệm có lời giải, luyện theo bài, theo chương và thi thử giữa kì, cuối kì.">
-<meta property="og:url" content="https://mongvanminh2005-blip.github.io/tai-lieu-THPT/toan-10/"><meta property="og:image" content="https://mongvanminh2005-blip.github.io/tai-lieu-THPT/toan-10/og.png">
+<meta property="og:url" content="https://mongvanminh2005-blip.github.io/tai-lieu-THPT/toan-10/"><meta property="og:image" content="https://mongvanminh2005-blip.github.io/tai-lieu-THPT/toan-10/og.png?v=3">
 <script>try{const t=JSON.parse(localStorage.getItem('t10-nen'));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='36' fill='%231238c9'/%3E%3Cpath d='M24 140h152M100 176V24' stroke='%23bfe3ff' stroke-width='12' stroke-linecap='round'/%3E%3Cpath d='M46 34c18 142 90 142 108 0' fill='none' stroke='%23fff' stroke-width='20' stroke-linecap='round'/%3E%3Ccircle cx='100' cy='140' r='17' fill='%23e8331f'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
 <style>
+.xt :is(.dau,.tb,.chuyen,#phieu,#ben,.pdau,footer,.cn,#tiepo){display:none!important}.xt .cot{min-height:0}.xt #lam{min-height:0;background:transparent}.xt .luoi{grid-template-columns:minmax(0,1fr);padding:4px}.xt article{margin:0}
 /* Khung nhìn: cỡ chữ gốc theo bề rộng màn hình, mọi kích thước tính theo rem/em nên cả trang co giãn cùng nhau.
    Đích: 1280×631 thấy trọn 9 chương và danh sách bài của một chương. */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0a1024);--ink:light-dark(#0b1230,#eef2ff);--mut:light-dark(#4d5674,#a9b3d3);--line:light-dark(#d3daeb,#2c3860);--soft:light-dark(#eef4ff,#141d3d);--blue:light-dark(#1238c9,#8fb0ff);--red:light-dark(#c9200e,#ff8a78);--ok:light-dark(#08733a,#63d694);--oks:light-dark(#e5f6eb,#0f2c22);--nos:light-dark(#fdeae7,#38181c);--nen2:light-dark(#e8effc,#060a18);--the:light-dark(#fff,#121b3a);--chon:light-dark(#e6eeff,#1f2e63);--bf:#1238c9}
@@ -101,7 +102,7 @@ nav{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:auto}nav a{fle
 <main id="tkt" class="w" hidden>
 <style>
 #tkt{padding-block:clamp(1rem,4vh,2.6rem)}.tkb{max-width:25rem;margin:auto}.tkb h1{margin:.9rem 0 .2rem}.tkb label{display:block;font-weight:600;margin:.85rem 0 .25rem}.tkb input{width:100%;height:2.9rem;border:1.5px solid var(--mut);border-radius:9px;background:var(--bg);color:var(--ink);padding:0 .85rem;font-size:1.05rem}.tkb input[aria-invalid=true]{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}.tkb small{display:block;color:var(--mut);margin-top:.25rem}
-.tkb .seg button{min-height:2.8rem}.tkb .seg [aria-pressed=true]{background:var(--bf);border-color:var(--bf);color:#fff}.mk{display:flex;gap:.4rem}.mk button{flex:none;min-width:4rem}#tkloi{color:var(--red);font-weight:600;margin-top:.7rem}#tkloi:empty{display:none}#tkgui{width:100%;min-height:2.9rem;margin-top:1rem}
+.tkhl{display:grid;grid-template-columns:minmax(0,1fr) 6.5rem;gap:.6rem}.tkb h2{margin:1.6rem 0 .5rem}.tkb .seg button{min-height:2.8rem}.tkb .seg [aria-pressed=true]{background:var(--bf);border-color:var(--bf);color:#fff}.mk{display:flex;gap:.4rem}.mk button{flex:none;min-width:4rem}#tkloi{color:var(--red);font-weight:600;margin-top:.7rem}#tkloi:empty{display:none}#tkgui{width:100%;min-height:2.9rem;margin-top:1rem}
 .lk{background:none;border-color:transparent;color:var(--blue);text-decoration:underline;font-weight:500;padding-inline:.3rem}.ma{font:800 2rem/1.35 "Be Vietnam Pro",sans-serif;letter-spacing:.08em;font-variant-numeric:tabular-nums;background:var(--soft);border-radius:12px;padding:.7rem 1rem;text-align:center;margin:.9rem 0;user-select:all}
 </style>
 <div class="tkb" id="tkb"></div>
@@ -172,11 +173,11 @@ dialog{border:0;border-radius:14px;padding:1.3rem;max-width:min(27rem,calc(100vw
 </main>
 <dialog id="hop"><p id="hopt"></p><div class="hai"><button class="pri" id="hopco"></button><button id="hopkhong" autofocus>Quay lại</button></div></dialog>
 
-<style>footer{border-top:1px solid var(--line);color:var(--mut);font-size:.88rem;padding-block:.8rem 1.3rem}</style>
-<footer><div class="w">Câu hỏi tự biên soạn theo Chương trình GDPT 2018 môn Toán. Tên chương, tên bài theo sách Toán 10, bộ Kết nối tri thức với cuộc sống.</div></footer>
+<style>footer a{color:var(--blue)}#monkhac{margin-bottom:.3rem;font-size:.95rem}body:has(#tkt:not([hidden]) #tkqt) #monkhac{display:none}footer{border-top:1px solid var(--line);color:var(--mut);font-size:.88rem;padding-block:.8rem 1.3rem}</style>
+<footer><div class="w"><p id="monkhac" hidden></p>Câu hỏi tự biên soạn theo Chương trình GDPT 2018 môn Toán. Tên chương, tên bài theo sách Toán 10, bộ Kết nối tri thức với cuộc sống.</div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
-<script src="bank.js?v=2"></script><script src="bank1.js?v=2"></script><script src="bank2.js?v=2"></script><script src="bank3.js?v=2"></script><script src="bank4.js?v=2"></script><script src="bank5.js?v=2"></script><script src="bank6.js?v=2"></script><script src="de.js?v=2"></script><script src="hinh.js?v=2"></script>
+<script src="bank.js?v=3"></script><script src="bank1.js?v=3"></script><script src="bank2.js?v=3"></script><script src="bank3.js?v=3"></script><script src="bank4.js?v=3"></script><script src="bank5.js?v=3"></script><script src="bank6.js?v=3"></script><script src="de.js?v=3"></script><script src="hinh.js?v=3"></script>
 <script>
 {
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -199,7 +200,8 @@ const MUC = {NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng'}, NAC 
 
 /* ---------- Lưu tiến trình ---------- */
 const doc1 = (k, m) => { try { return JSON.parse(localStorage.getItem(k)) ?? m; } catch (e) { return m; } };
-const ghi = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+const XT = parent !== window && location.hash === '#xem-truoc'; // trang quản trị mở trang này trong khung nhỏ để xem trước một câu
+const ghi = (k, v) => { if (XT) return; try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 let S = doc1('t10-tt', {q: {}, ex: []}), P = null, ref = null, sanSang = false, dangGhi = false, canGhi = false;
 S.b ??= {};
 async function dayLen() { // mỗi lần chỉ một lượt ghi
@@ -225,39 +227,44 @@ async function noiDb() {
 }
 
 /* ---------- Tài khoản, chỉ có ở bản web riêng ---------- */
-const TK = {url: '', khoa: '', mien: '@toan-10.mongvanminh2005-blip.github.io', batBuoc: false}; // batBuoc: true thì phải đăng nhập mới dùng được trang
+const MON = 'toan-10', GOC = '../', CAC_MON = {'toan-10': ['Toán 10', 'toan-10/'], 'vat-ly-10': ['Vật lý 10', 'vat-ly-10/'], 'vat-ly-12': ['Vật lý 12', '']}; // Vật lý 12 nằm ở gốc của web, các môn khác nằm trong thư mục con
+const TK = {url: 'https://pmjrleeoiinjegrwpnfb.supabase.co', khoa: 'sb_publishable_BwAu087fBz_0X_fFXyWUTQ_kNbwhykL', mien: '@luyen-tap.mongvanminh2005-blip.github.io', batBuoc: false}; // một tài khoản dùng cho cả ba môn; batBuoc: true thì phải đăng nhập mới dùng được trang
 const coTk = !!TK.url && !window.claude;
-let tk = coTk ? doc1('t10-tk', null) : null, kieu = 'vao', tkMa = '', tkVe = '', tkBan = false, dangDb = null, canDb = false, henT = 0, lucDb = 0, loiDb = false;
+let tk = coTk && !XT ? doc1('lt-tk', null) : null, kieu = 'vao', tkMa = '', tkVe = '', tkBan = false, dangDb = null, canDb = false, henT = 0, lucDb = 0, loiDb = false;
 async function goi(duong, {method = 'POST', body, token, them} = {}) {
   let r; try { r = await fetch(TK.url + duong, {method, headers: {apikey: TK.khoa, 'Content-Type': 'application/json', ...(token && {Authorization: 'Bearer ' + token}), ...them}, body: body && JSON.stringify(body)}); } catch (e) { throw Object.assign(Error('mang'), {ma: 0}); }
-  const j = await r.json().catch(() => null); if (!r.ok) throw Object.assign(Error(j?.loi || ''), {ma: r.status}); return j;
+  const j = await r.json().catch(() => null); if (!r.ok) throw Object.assign(Error(j?.loi || ''), {ma: r.status, loai: j?.error_code}); return j;
 }
-const luuTk = d => { tk = d && {a: d.access_token, r: d.refresh_token, h: Date.now() + d.expires_in * 1000, id: d.user.id, ten: d.user.email.split('@')[0]}; ghi('t10-tk', tk); veTkn(); };
+const luuTk = d => { tk = d && {a: d.access_token, r: d.refresh_token, h: Date.now() + d.expires_in * 1000, id: d.user.id, ten: d.user.email.split('@')[0]}; ghi('lt-tk', tk); veTkn(); };
 async function the() { // khoá truy cập còn hạn; tab khác có thể vừa đổi khoá nên đọc lại trước
-  tk = doc1('t10-tk', null); if (!tk) throw Error('phien'); if (tk.h - Date.now() > 60000) return tk.a;
+  tk = doc1('lt-tk', null); if (!tk) throw Error('phien'); if (tk.h - Date.now() > 60000) return tk.a;
   try { luuTk(await goi('/auth/v1/token?grant_type=refresh_token', {body: {refresh_token: tk.r}})); return tk.a; } catch (e) { if (e.ma >= 400 && e.ma < 500 && e.ma !== 429) luuTk(null); throw e; }
 }
 function dongBo() { // lấy kết quả trong tài khoản về, gộp với máy này rồi gửi lại
   if (!tk) return Promise.resolve(); if (dangDb) { canDb = true; return dangDb; }
   return dangDb = (async () => {
-    const a = await the(), id = tk.id, d = await goi('/rest/v1/tien_trinh?select=du_lieu', {method: 'GET', token: a}); if (tk?.id !== id) return;
+    const a = await the(), id = tk.id, d = await goi(`/rest/v1/lt_tien_trinh?user_id=eq.${id}&mon=eq.${MON}&select=du_lieu`, {method: 'GET', token: a}); if (tk?.id !== id) return;
     if (d?.[0]) gop(d[0].du_lieu); ghi('t10-tt', S);
-    await goi('/rest/v1/tien_trinh?on_conflict=user_id', {token: a, them: {Prefer: 'resolution=merge-duplicates,return=minimal'}, body: {user_id: id, du_lieu: S, cap_nhat: new Date().toISOString()}}); lucDb = Date.now();
+    await goi('/rest/v1/lt_tien_trinh?on_conflict=user_id,mon', {token: a, them: {Prefer: 'resolution=merge-duplicates,return=minimal'}, body: {user_id: id, mon: MON, du_lieu: S}}); lucDb = Date.now();
   })().then(() => { loiDb = false; }, e => { loiDb = true; throw e; }).finally(() => { dangDb = null; if (canDb) { canDb = false; henDb(); } });
 }
 const henDb = () => { if (tk) { clearTimeout(henT); henT = setTimeout(() => dongBo().catch(() => {}), 1500); } };
 const taiVe = () => dongBo().then(() => { if (!$('#home').hidden || !$('#kho').hidden || tk && !$('#tkt').hidden && !tkMa) ve(); }, () => {});
 function veTkn() { const b = $('#tkn'); b.hidden = !coTk; b.textContent = tk ? tk.ten : 'Đăng nhập'; b.classList.toggle('vao', !!tk); b.setAttribute('aria-label', tk ? 'Tài khoản ' + tk.ten : 'Đăng nhập'); document.body.classList.toggle('cotk', coTk); }
 const tenSach = t => t.trim().toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\s_-]+/g, '.').replace(/[^a-z0-9.]/g, '').replace(/\.{2,}/g, '.').replace(/^\.|\.$/g, '');
-const xoaMay = () => { S = {q: {}, ex: [], b: {}}; P = null; ghi('t10-tt', null); ghi('t10-bai', null); }; // máy dùng chung: không để lại kết quả của người vừa đăng xuất
+const xoaMay = () => { S = {q: {}, ex: [], b: {}}; P = null; for (const m of ['t10', 'vl10', 'vl12']) { ghi(m + '-tt', null); ghi(m + '-bai', null); } ghi('lt-chu', null); }; // máy dùng chung: không để lại kết quả của người vừa đăng xuất
+const monKhac = lop => Object.keys(CAC_MON).filter(m => m !== MON).map(m => `<a class="${lop}" href="${GOC}${CAC_MON[m][1]}">${CAC_MON[m][0]}</a>`).join(lop ? '' : ', ');
+if (coTk) { $('#monkhac').hidden = false; $('#monkhac').innerHTML = 'Học môn khác: ' + monKhac('') + '.'; }
 function trangTk() {
   man('tkt'); $$('nav a').forEach(a => a.removeAttribute('aria-current')); const o = $('#tkb');
   if (tkMa) { o.innerHTML = `<h1>${kieu === 'quen' ? 'Đã đặt mật khẩu mới' : 'Tạo tài khoản xong'}</h1><p>Đây là mã khôi phục của bạn. Chép ra giấy hoặc chụp màn hình lại. Khi quên mật khẩu, bạn cần mã này để đặt mật khẩu mới.</p><p class="ma" id="tkmaso">${esc(tkMa)}</p><div class="hai"><button id="tkchep">Sao chép mã</button><button class="pri" id="tkxong">Đã cất mã, vào học</button></div>`; return; }
-  if (tk) { const l = tiLe(() => true); o.innerHTML = `<h1>${esc(tk.ten)}</h1><p>${loiDb ? 'Chưa gửi được kết quả mới nhất lên tài khoản. Trang sẽ tự gửi lại khi có mạng.' : `Đã lưu ${l.l} câu và ${S.ex.length} bài đã làm vào tài khoản. Đăng nhập ở máy khác là thấy lại.`}</p><div class="hai" style="margin-top:1rem"><button class="pri" data-go="">Vào học</button><button id="tkra">Đăng xuất</button></div><p style="margin-top:2rem"><button class="lk" id="tkxoa">Xoá tài khoản</button></p>`; return; }
+  if (tk && kieu === 'doi') { o.innerHTML = `<h1>Đổi mật khẩu</h1><form id="tkf2" novalidate><input type="text" name="username" autocomplete="username" value="${esc(tk.ten)}" hidden><label for="tkcu">Mật khẩu hiện tại</label><input id="tkcu" type="password" autocomplete="current-password" maxlength="72"><label for="tkm2">Mật khẩu mới</label><input id="tkm2" type="password" autocomplete="new-password" maxlength="72" aria-describedby="tkg2"><small id="tkg2">Ít nhất 8 kí tự.</small><p id="tkloi" role="alert"></p><button class="pri" id="tkgui">Đổi mật khẩu</button></form><p style="text-align:center;margin-top:.5rem"><button class="lk" id="tkthoi">Giữ mật khẩu cũ</button></p>`; return; }
+  if (tk) { const l = tiLe(() => true); o.innerHTML = `<h1>${esc(tk.ten)}</h1><p>${loiDb ? 'Chưa gửi được kết quả mới nhất lên tài khoản. Trang sẽ tự gửi lại khi có mạng.' : `Đã lưu ${l.l} câu và ${S.ex.length} bài đã làm vào tài khoản. Đăng nhập ở máy khác là thấy lại.`}</p><div class="hai" style="margin-top:1rem"><button class="pri" data-go="">Vào học</button><button id="tkra">Đăng xuất</button></div><div id="tkqt" hidden><h2>Quản trị</h2><a class="nut" href="${GOC}quan-tri/">Mở trang quản trị</a></div><h2>Học môn khác</h2><div class="hai">${monKhac('nut')}</div><p style="margin-top:2rem"><button class="lk" id="tkdoi">Đổi mật khẩu</button><button class="lk" id="tkxoa">Xoá tài khoản</button></p>`;
+    return the().then(a => goi(`/rest/v1/lt_quan_tri?user_id=eq.${tk.id}&select=user_id`, {method: 'GET', token: a})).then(d => { if (d?.length && $('#tkqt')) $('#tkqt').hidden = false; }, () => {}); }
   const moi = kieu === 'moi', quen = kieu === 'quen';
   o.innerHTML = `<div class="seg" role="group" aria-label="Đăng nhập hoặc tạo tài khoản"><button data-tk="vao" aria-pressed="${kieu === 'vao'}">Đăng nhập</button><button data-tk="moi" aria-pressed="${moi}">Tạo tài khoản</button></div>
-<h1>${quen ? 'Đặt lại mật khẩu' : moi ? 'Tạo tài khoản' : 'Đăng nhập'}</h1><p class="mut">${quen ? 'Dùng mã khôi phục bạn nhận được lúc tạo tài khoản.' : moi ? 'Chỉ cần tên và mật khẩu, không cần email hay số điện thoại.' : TK.batBuoc ? 'Đăng nhập để làm bài và xem lại kết quả của bạn.' : 'Để giữ kết quả khi đổi máy. Chưa đăng nhập vẫn làm bài được.'}</p>
-<form id="tkf" novalidate><label for="tkten">Tên đăng nhập</label><input id="tkten" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" ${moi ? 'aria-describedby="tkgt"' : ''}>${moi ? '<small id="tkgt">Chữ không dấu, số và dấu chấm. Ví dụ: an.12a1</small>' : ''}
+<h1>${quen ? 'Đặt lại mật khẩu' : moi ? 'Tạo tài khoản' : 'Đăng nhập'}</h1><p class="mut">${quen ? 'Dùng mã khôi phục bạn nhận được lúc tạo tài khoản.' : moi ? 'Không cần email hay số điện thoại. Một tài khoản dùng cho cả Toán 10, Vật lý 10 và Vật lý 12.' : TK.batBuoc ? 'Đăng nhập để làm bài và xem lại kết quả của bạn.' : 'Để giữ kết quả khi đổi máy. Chưa đăng nhập vẫn làm bài được.'}</p>
+<form id="tkf" novalidate>${moi ? '<div class="tkhl"><span><label for="tkht">Họ tên</label><input id="tkht" name="name" autocomplete="name" maxlength="60" aria-describedby="tkgh"></span><span><label for="tklop">Lớp</label><input id="tklop" autocomplete="off" maxlength="20"></span></div><small id="tkgh">Không bắt buộc. Người quản lí trang xem được họ tên, lớp và kết quả làm bài của tài khoản.</small>' : ''}<label for="tkten">Tên đăng nhập</label><input id="tkten" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" ${moi ? 'aria-describedby="tkgt"' : ''}>${moi ? '<small id="tkgt">Chữ không dấu, số và dấu chấm. Ví dụ: an.12a1</small>' : ''}
 ${quen ? '<label for="tkm">Mã khôi phục</label><input id="tkm" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="XXXX-XXXX">' : ''}
 <label for="tkmk">Mật khẩu${quen ? ' mới' : ''}</label><span class="mk"><input id="tkmk" name="password" type="password" autocomplete="${kieu === 'vao' ? 'current-password' : 'new-password'}" maxlength="72" ${kieu === 'vao' ? '' : 'aria-describedby="tkgm"'}><button type="button" id="tkhien" aria-pressed="false" aria-label="Hiện mật khẩu">Hiện</button></span>${kieu === 'vao' ? '' : '<small id="tkgm">Ít nhất 8 kí tự. Đặt riêng cho trang này, đừng dùng lại mật khẩu email hay Facebook.</small>'}
 <p id="tkloi" role="alert"></p><button class="pri" id="tkgui">${quen ? 'Đặt mật khẩu mới' : moi ? 'Tạo tài khoản' : 'Đăng nhập'}</button></form>${kieu === 'vao' ? '<p style="text-align:center;margin-top:.5rem"><button class="lk" data-tk="quen">Quên mật khẩu</button></p>' : ''}`;
@@ -269,10 +276,18 @@ async function guiTk() {
   if (k === 'vao' ? !mk : mk.length < 8) return bao1(k === 'vao' ? 'Bạn chưa nhập mật khẩu.' : 'Mật khẩu cần ít nhất 8 kí tự.', m);
   tkBan = true; nut.disabled = true; nut.textContent = 'Đang gửi…'; let ma = '';
   try {
-    if (k !== 'vao') ma = (await goi('/functions/v1/tai-khoan', {body: {viec: k === 'moi' ? 'dang-ki' : 'dat-lai', ten, mk, ma: $('#tkm')?.value}})).ma;
-    luuTk(await goi('/auth/v1/token?grant_type=password', {body: {email: ten + TK.mien, password: mk}})); tkMa = ma; await dongBo().catch(() => {});
+    if (k !== 'vao') ma = (await goi('/functions/v1/luyen-tap', {body: {viec: k === 'moi' ? 'dang-ki' : 'dat-lai', ten, mk, ma: $('#tkm')?.value, ho_ten: $('#tkht')?.value, lop: $('#tklop')?.value}})).ma;
+    luuTk(await goi('/auth/v1/token?grant_type=password', {body: {email: ten + TK.mien, password: mk}})); if (doc1('lt-chu', tk.id) !== tk.id) xoaMay(); ghi('lt-chu', tk.id); tkMa = ma; await dongBo().catch(() => {});
     if (tkMa) trangTk(); else di(tkVe);
-  } catch (e) { bao1(e.message && e.message !== 'mang' ? e.message : e.ma === 429 ? 'Bạn thử quá nhiều lần. Đợi vài phút rồi thử lại.' : e.ma === 400 ? 'Tên đăng nhập hoặc mật khẩu chưa đúng.' : `Chưa nối được máy chủ. Thử lại sau ít phút.${TK.batBuoc ? '' : ' Bạn vẫn làm bài được khi chưa đăng nhập.'}`, e.ma === 400 && k === 'vao' ? m : e.ma === 409 ? o : null); nut.disabled = false; nut.textContent = chu; }
+  } catch (e) { bao1(e.message && e.message !== 'mang' ? e.message : e.ma === 429 ? 'Bạn thử quá nhiều lần. Đợi vài phút rồi thử lại.' : e.loai === 'user_banned' ? 'Tài khoản này đang bị khoá. Hãy hỏi người quản lí trang.' : e.ma === 400 ? 'Tên đăng nhập hoặc mật khẩu chưa đúng.' : `Chưa nối được máy chủ. Thử lại sau ít phút.${TK.batBuoc ? '' : ' Bạn vẫn làm bài được khi chưa đăng nhập.'}`, e.ma === 400 && k === 'vao' ? m : e.ma === 409 ? o : null); nut.disabled = false; nut.textContent = chu; }
+  tkBan = false;
+}
+async function doiMk() {
+  const a = $('#tkcu'), b = $('#tkm2'), nut = $('#tkgui'), bao1 = (t, x) => { [a, b].forEach(i => i.removeAttribute('aria-invalid')); $('#tkloi').textContent = t; if (x) { x.setAttribute('aria-invalid', 'true'); x.focus(); } }; if (tkBan) return; bao1('');
+  if (!a.value) return bao1('Bạn chưa nhập mật khẩu hiện tại.', a); if (b.value.length < 8) return bao1('Mật khẩu mới cần ít nhất 8 kí tự.', b);
+  tkBan = true; nut.disabled = true;
+  try { const d = await goi('/auth/v1/token?grant_type=password', {body: {email: tk.ten + TK.mien, password: a.value}}); await goi('/auth/v1/user', {method: 'PUT', token: d.access_token, body: {password: b.value}}); luuTk(d); kieu = 'vao'; trangTk(); hoi('Đã đổi mật khẩu. Các máy khác đang đăng nhập sẽ phải đăng nhập lại.', 'Đóng', () => {}); $('#hopkhong').hidden = true; }
+  catch (e) { nut.disabled = false; bao1(e.loai === 'same_password' ? 'Mật khẩu mới phải khác mật khẩu hiện tại.' : e.loai === 'weak_password' ? 'Mật khẩu này dễ đoán quá. Hãy chọn mật khẩu khác, có cả chữ và số.' : e.ma === 400 ? 'Mật khẩu hiện tại chưa đúng.' : e.ma === 429 ? 'Bạn thử quá nhiều lần. Đợi vài phút rồi thử lại.' : 'Chưa nối được máy chủ. Thử lại sau ít phút.', e.loai === 'same_password' || e.loai === 'weak_password' ? b : e.ma === 400 ? a : null); }
   tkBan = false;
 }
 async function raTk(luon) {
@@ -280,10 +295,28 @@ async function raTk(luon) {
   if (tk) goi('/auth/v1/logout?scope=local', {token: tk.a}).catch(() => {}); luuTk(null); xoaMay(); kieu = 'vao'; trangTk();
 }
 const xoaTk = () => hoi(`Xoá tài khoản ${tk.ten} và toàn bộ kết quả của tài khoản này? Không khôi phục lại được.`, 'Xoá tài khoản', async () => {
-  try { await goi('/functions/v1/tai-khoan', {body: {viec: 'xoa'}, token: await the()}); } catch (e) { return hoi('Chưa xoá được tài khoản. Kiểm tra mạng rồi thử lại.', 'Đóng', () => {}); } luuTk(null); xoaMay(); di('');
+  try { await goi('/functions/v1/luyen-tap', {body: {viec: 'xoa'}, token: await the()}); } catch (e) { return hoi('Chưa xoá được tài khoản. Kiểm tra mạng rồi thử lại.', 'Đóng', () => {}); } luuTk(null); xoaMay(); di('');
 }, 'Giữ lại', () => {});
-if (coTk) { addEventListener('online', henDb); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && tk && Date.now() - lucDb > 60000) taiVe(); }); document.addEventListener('submit', e => { if (e.target.id === 'tkf') { e.preventDefault(); guiTk(); } }); }
+if (coTk) { addEventListener('online', henDb); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && tk && Date.now() - lucDb > 60000) taiVe(); }); document.addEventListener('submit', e => { if (e.target.id === 'tkf') { e.preventDefault(); guiTk(); } if (e.target.id === 'tkf2') { e.preventDefault(); doiMk(); } });
+  // đăng nhập, đăng xuất ở thẻ khác thì trang này theo ngay
+  addEventListener('storage', e => { if (e.key !== 'lt-tk') return; const m = doc1('lt-tk', null); if (tk && m?.id !== tk.id) return location.reload(); const moi = !tk; tk = m; veTkn(); if (moi && tk) taiVe(); }); }
 
+/* ---------- Câu hỏi quản trị viên đã sửa trên web ----------
+   Bản sửa nằm ở bảng lt_sua_cau. Lần tải gần nhất giữ trên máy nên mở trang là có ngay, rồi trang hỏi lại máy chủ xem có gì mới. */
+const CAU_GOC = new Map(); // nội dung gốc của câu đã sửa; undefined: câu thêm mới
+function suaKho(ds) {
+  for (const [ma, g] of CAU_GOC) { if (!g) { delete Q[ma]; continue; } const q = Q[ma]; for (const k in q) delete q[k]; Object.assign(q, g); } CAU_GOC.clear();
+  for (const {ma, noi_dung: n, an} of Array.isArray(ds) ? ds : []) {
+    const cu = Q[ma], q = {...cu, ...n, id: ma, an: !!an}; if (!cu) { const b = BAI.find(b => b[0] === q.bai); if (!b || !PHAN[q.loai]) continue; q.ch = b[1]; }
+    if (!q.de || (q.loai === 'tn' ? q.pa?.length !== 4 : q.loai === 'ds' ? q.y?.length !== 4 : isNaN(num(q.ds)))) continue; // bản sửa hỏng thì dùng bản gốc
+    CAU_GOC.set(ma, cu && {...cu}); if (cu) { delete cu.r; Object.assign(cu, q); } else Q[ma] = q;
+  }
+  ALL.splice(0, ALL.length, ...Object.values(Q).filter(q => !q.an && q.id !== 'xem'));
+}
+const boAn = ids => { const r = [...ids]; r.forEach((id, i) => { const q = Q[id]; if (!q.an) return; const co = new Set(r), t = ALL.filter(x => x.loai === q.loai && x.ch === q.ch && !co.has(x.id)).sort((a, b) => (a.bai !== q.bai) - (b.bai !== q.bai) || (a.muc !== q.muc) - (b.muc !== q.muc))[0]; if (t) r[i] = t.id; }); return r.filter(id => !Q[id].an); }; // câu bị ẩn trong đề cố định được thay bằng câu gần giống nhất
+async function taiSua() {
+  try { const d = await goi(`/rest/v1/lt_sua_cau?mon=eq.${MON}&select=ma,noi_dung,an&order=ma`, {method: 'GET'}); if (JSON.stringify(d) === JSON.stringify(doc1('lt-sua-' + MON, []))) return; ghi('lt-sua-' + MON, d); if (P && !P.xong) return; suaKho(d); if ($('#lam').hidden) ve(); } catch (e) {} // đang làm bài thì để lần mở sau mới đổi
+}
 /* ---------- Tạo đề ----------
    Mã đề: bai-5, on-menhde (ôn tập cuối chương), chuong-menhde-1, gk1-1 (giữa kì 1), ck1-1, gk2-1, ck2-1, ngau (tự chọn chương), cau-sai */
 const theoMuc = ids => ids.sort((a, b) => NAC[Q[a].muc] - NAC[Q[b].muc]);
@@ -316,7 +349,7 @@ function keTiep(k) {
 }
 /* ---------- Bắt đầu một bài ---------- */
 function batDau(k, m, d) {
-  const ids = d.ids.filter(id => Q[id]), vt = tron(Array.from({length: ids.length + 3}, (_, i) => i % 4)); let n = 0; // rải đều vị trí đáp án đúng
+  const ids = boAn(d.ids.filter(id => Q[id])), vt = tron(Array.from({length: ids.length + 3}, (_, i) => i % 4)); let n = 0; // rải đều vị trí đáp án đúng
   const cau = ids.map(id => { if (Q[id].loai !== 'tn') return {id}; const h = tron([1, 2, 3]); h.splice(vt[n++], 0, 0); return {id, h}; });
   P = {k, ten: d.ten, mode: m, cau, i: 0, tl: {}, xem: {}, co: {}, bd: Date.now()}; if (m === 'thi') P.het = Date.now() + 60000 * d.phut;
   luuBai(); di('lam-bai');
@@ -465,7 +498,7 @@ function dongHo() { // đồng hồ hiện sẵn, bấm vào thì ẩn; 5 phút 
 }
 setInterval(() => { if (P?.het && !P.xong) dongHo(); }, 1000);
 let hopFn = null, hopFn2 = null;
-function hoi(t, nhan, fn, nhan2 = 'Quay lại', fn2 = null) { $('#hopt').textContent = t; $('#hopco').textContent = nhan; $('#hopkhong').textContent = nhan2; hopFn = fn; hopFn2 = fn2; $('#hopco').classList.toggle('pri', !fn2); $('#hopkhong').classList.toggle('pri', !!fn2); $('#hop').showModal(); }
+function hoi(t, nhan, fn, nhan2 = 'Quay lại', fn2 = null) { $('#hopkhong').hidden = false; $('#hopt').textContent = t; $('#hopco').textContent = nhan; $('#hopkhong').textContent = nhan2; hopFn = fn; hopFn2 = fn2; $('#hopco').classList.toggle('pri', !fn2); $('#hopkhong').classList.toggle('pri', !!fn2); $('#hop').showModal(); }
 function bamNop() { // còn câu bỏ trống hoặc đã đánh dấu thì nhắc và chỉ thẳng tới câu đó
   const thi = P.mode === 'thi', tr = P.cau.map((c, i) => i).filter(i => thi ? !daLam(P.cau[i]) : !hien(P.cau[i])), dd = P.cau.map((c, i) => i).filter(i => P.co[P.cau[i].id] && !tr.includes(i));
   if (!thi && !tr.length) return nop(); const den1 = tr[0] ?? dd[0], ds = [tr.length && `${tr.length} câu chưa ${thi ? 'trả lời đủ' : 'làm'}`, dd.length && `${dd.length} câu đã đánh dấu để xem lại`].filter(Boolean).join(' và ');
@@ -543,6 +576,7 @@ document.addEventListener('click', e => {
   if (id === 'tkhien') { const m = $('#tkmk'), an = m.type === 'text'; m.type = an ? 'password' : 'text'; b.textContent = an ? 'Hiện' : 'Ẩn'; b.setAttribute('aria-pressed', !an); return; }
   if (id === 'tkchep') return navigator.clipboard.writeText(tkMa).then(() => b.textContent = 'Đã sao chép', () => b.textContent = 'Hãy chép tay mã này');
   if (id === 'tkxong') { tkMa = ''; return di(tkVe); }
+  if (id === 'tkdoi' || id === 'tkthoi') { kieu = id === 'tkdoi' ? 'doi' : 'vao'; trangTk(); return $('#tkcu')?.focus(); }
   if (id === 'tkra') return raTk();
   if (id === 'tkxoa') return xoaTk();
   if (d.bd) return d.m === 'thi' ? di(d.bd) : khoiDong(d.bd, 'luyen');
@@ -612,7 +646,15 @@ addEventListener('online', () => { if (!$('#loitoan').hidden) taiToan(); });
 
 /* ---------- Khởi động ---------- */
 const hopLe = p => p?.cau?.length && p.cau.every(c => Q[c.id]) ? {xem: {}, co: {}, tl: {}, ...p} : null, cu = doc1('t10-bai', null);
-const chay = d => { P = hopLe(d?.P) || hopLe(cu); if (P?.het && !P.xong && P.het < Date.now()) nop(true); if (d?.dang && P) di('lam-bai'); else ve(); noiDb(); veTkn(); if (tk) taiVe(); };
+function xemTruoc() { // nhận một câu từ trang quản trị, hiện đúng như học sinh thấy
+  document.body.classList.add('xt'); tuGiua = false; tungCau = false; phimTat = false; chu12 = 1; const cao = () => parent.postMessage({viec: 'cao', cao: $('#c0')?.offsetHeight || 0}, location.origin);
+  addEventListener('message', e => {
+    if (e.origin !== location.origin || e.source !== parent || e.data?.viec !== 'xem') return; const q = Q.xem = {...e.data.q, id: 'xem'}; delete q.r;
+    try { P = {k: 'bai-0', ten: 'Xem trước', mode: 'luyen', cau: [{id: 'xem', h: [0, 1, 2, 3]}], i: 0, tl: {}, xem: {}, co: {}, bd: Date.now()}; if (e.data.giai) { P.xem.xem = 1; P.tl.xem = q.loai === 'tn' ? 0 : q.loai === 'ds' ? q.y.map(y => y.d) : q.ds; } trangLam(); scrollTo(0, 0); cao(); setTimeout(cao, 400); } catch (x) { parent.postMessage({viec: 'hong'}, location.origin); }
+  });
+  parent.postMessage({viec: 'san-sang'}, location.origin);
+}
+const chay = d => { if (XT) return xemTruoc(); if (coTk) { suaKho(doc1('lt-sua-' + MON, [])); taiSua(); } P = hopLe(d?.P) || hopLe(cu); if (P?.het && !P.xong && P.het < Date.now()) nop(true); if (d?.dang && P) di('lam-bai'); else ve(); noiDb(); veTkn(); if (tk) taiVe(); };
 if (!window.katex || !$('link[href*="KaTeX"]').sheet) taiToan();
 window.claude?.hot?.snapshot(() => ({P, dang: !$('#lam').hidden}));
 window.claude?.hot?.ready ? window.claude.hot.ready(chay) : chay(window.claude?.hot?.data ?? {});

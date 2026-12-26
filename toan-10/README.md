@@ -2,7 +2,13 @@
 
 Trang luyện tập và thi thử trắc nghiệm Toán 10: https://mongvanminh2005-blip.github.io/tai-lieu-THPT/toan-10/
 
-Web tĩnh (HTML, CSS, JavaScript thuần), chạy trên GitHub Pages, không cần máy chủ. Kết quả làm bài lưu trong trình duyệt của từng người dùng.
+Web tĩnh (HTML, CSS, JavaScript thuần), chạy trên GitHub Pages.
+
+## Tài khoản
+
+Học sinh có thể tạo tài khoản để giữ kết quả khi đổi máy, không bắt buộc. Một tài khoản dùng cho cả ba trang Toán 10, Vật lý 10, Vật lý 12. Tài khoản và kết quả nằm ở dự án Supabase `on-ielts`, trong các bảng có tên bắt đầu bằng `lt_`; hàm máy chủ tên là `luyen-tap`. Chưa đăng nhập thì kết quả chỉ lưu trong trình duyệt.
+
+Câu hỏi sửa ở trang quản trị nằm trong bảng `lt_sua_cau` và được chồng lên kho câu hỏi khi mở trang, các tệp trong kho này không đổi.
 
 ## Các tệp
 
