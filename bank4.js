@@ -56,7 +56,7 @@ D Khi nung đến nhiệt độ thích hợp, đồng nóng chảy ở một nhi
 D Các nguyên tử trong đồng rắn dao động quanh những vị trí cân bằng cố định. | Đây là đặc điểm chuyển động của hạt trong chất rắn.
 > Một giọt nước có khối lượng 0,05 g. Khối lượng mol của nước là 18 g/mol, $N_A = 6,02.10^{23}$ mol⁻¹. Số phân tử nước trong giọt là $x.10^{21}$. Tìm $x$ (làm tròn đến hai chữ số sau dấu phẩy).
 # 1,67 |
-= $N = \dfrac{0,05}{18}.6,02.10^{23} \approx 1,67.10^{21}$.
+= Số phân tử bằng số mol nhân với số Avogadro: $N = \dfrac{m}{M}N_A = \dfrac{0,05}{18}.6,02.10^{23} \approx 1,67.10^{21}$ nên $x \approx 1,67$.
 > Nước lỏng có khối lượng riêng 1 g/cm³ và khối lượng mol 18 g/mol. Lấy $N_A = 6,02.10^{23}$ mol⁻¹. Thể tích trung bình ứng với mỗi phân tử nước là $x.10^{-23}$ cm³. Tìm $x$ (làm tròn đến hai chữ số sau dấu phẩy).
 # 2,99 |
 = 1 mol nước chiếm 18 cm³ nên mỗi phân tử ứng với $\dfrac{18}{6,02.10^{23}} \approx 2,99.10^{-23}$ cm³.
@@ -137,7 +137,7 @@ D Khi bóng nằm yên trên sàn, tổng nội năng của bóng, sàn và khô
 - 6073 °C.
 - 5800 °C.
 - 5427 °C.
-= $t = 5800 - 273 = 5527$ °C.
+= Từ $T = t + 273$ suy ra $t = T - 273 = 5800 - 273 = 5527$ °C.
 ? [TH] Thuỷ ngân đông đặc ở −39 °C. Vì vậy, nhiệt kế thuỷ ngân không dùng được để đo
 + nhiệt độ −50 °C ở Nam Cực.
 - nhiệt độ của nước đang sôi.
@@ -174,10 +174,10 @@ D Nhiệt độ của mỗi vật theo thang Kelvin là 313 K. | $40 + 273 = 313
 S Nếu cho A tiếp xúc với vật C ở 313 K thì A truyền nhiệt cho C. | C cũng ở 40 °C nên không có sự truyền nhiệt.
 > Vàng nóng chảy ở 1337 K. Lấy $T = t + 273$. Nhiệt độ này bằng bao nhiêu °C?
 # 1064 | °C
-= $t = 1337 - 273 = 1064$ °C.
+= Từ $T = t + 273$ suy ra $t = T - 273 = 1337 - 273 = 1064$ °C.
 > Một bản tin thời tiết ở Mỹ báo nhiệt độ ngoài trời là 77 °F. Biết $t(^\circ F) = 1,8t(^\circ C) + 32$. Nhiệt độ này bằng bao nhiêu °C?
 # 25 | °C
-= $t = \dfrac{77 - 32}{1,8} = 25$ °C.
+= Từ $77 = 1,8t + 32$ suy ra $t = \dfrac{77 - 32}{1,8} = \dfrac{45}{1,8} = 25$ °C.
 === 4
 ? [NB] Nhiệt lượng cần để làm nóng một vật **không** phụ thuộc vào
 + hình dạng của vật.
@@ -220,7 +220,7 @@ S Nếu cho A tiếp xúc với vật C ở 313 K thì A truyền nhiệt cho C.
 - 10 °C.
 - 42 °C.
 - 84 °C.
-= $\Delta T = \dfrac{4,2.10^6}{50.4200} = 20$ K.
+= Đổi 4,2 MJ = $4,2.10^6$ J. Từ $Q = mc\,\Delta T$ suy ra $\Delta T = \dfrac{Q}{mc} = \dfrac{4,2.10^6}{50.4200} = 20$ K, tức là nhiệt độ tăng thêm 20 °C.
 ! Ấm nhôm khối lượng 0,5 kg chứa 2 kg nước ở 25 °C, được đun bằng bếp điện 1500 W đến 100 °C. Nhiệt dung riêng của nước là 4200 J/kg.K, của nhôm là 880 J/kg.K.
 D Nước nhận nhiệt lượng 630 kJ. | $2.4200.75 = 630\,000$ J.
 D Ấm nhôm nhận nhiệt lượng 33 kJ. | $0,5.880.75 = 33\,000$ J.
@@ -231,7 +231,7 @@ S Nếu ấm chỉ chứa 1 kg nước thì thời gian đun giảm còn đúng 
 = $c = \dfrac{0,3.4200.(24 - 20)}{0,2.(100 - 24)} \approx 332$ J/kg.K.
 > Tấm thu năng lượng mặt trời rộng 2 m² nhận bức xạ có cường độ 800 W/m² và chuyển 70% năng lượng này thành nhiệt làm nóng 80 kg nước. Cho $c = 4200$ J/kg.K. Sau 1 giờ, nhiệt độ nước tăng thêm bao nhiêu °C?
 # 12 | °C
-= $Q = 0,7.800.2.3600 = 4,032.10^6$ J; $\Delta T = \dfrac{4,032.10^6}{80.4200} = 12$ K.
+= Trong 1 giờ (3600 s), nước nhận 70% năng lượng bức xạ: $Q = 0,7.800.2.3600 = 4,032.10^6$ J. Suy ra $\Delta T = \dfrac{Q}{mc} = \dfrac{4,032.10^6}{80.4200} = 12$ K, tức là nhiệt độ tăng thêm 12 °C.
 === 5
 ? [NB] Nhiệt lượng cần để làm nóng chảy hoàn toàn $m$ kg một chất rắn đang ở nhiệt độ nóng chảy, có nhiệt nóng chảy riêng $\lambda$, là
 + $Q = \lambda m$.
@@ -268,7 +268,7 @@ S Nếu ấm chỉ chứa 1 kg nước thì thời gian đun giảm còn đúng 
 - 401 s.
 - 321 s.
 - 626 s.
-= $t = \dfrac{0,6.3,34.10^5}{0,8.500} = 501$ s.
+= Nước đá ở 0 °C cần nhiệt lượng $\lambda m = 3,34.10^5.0,6 = 200\,400$ J để tan hết. Mỗi giây bếp cung cấp $0,8.500 = 400$ J nên $t = \dfrac{200\,400}{400} = 501$ s.
 ? [TH] Dây chảy của cầu chì được làm bằng hợp kim có
 + nhiệt độ nóng chảy thấp.
 - nhiệt độ nóng chảy rất cao.
@@ -287,7 +287,7 @@ S Khi 2 kg chì lỏng đông đặc hoàn toàn ở nhiệt độ nóng chảy,
 S Trong lúc nóng chảy, nhiệt lượng cung cấp làm nhiệt độ của chì tăng dần. | Nhiệt độ không đổi trong suốt quá trình nóng chảy.
 > Làm lạnh 2 kg nước từ 25 °C đến khi đông đặc hoàn toàn thành nước đá ở 0 °C. Cho $c = 4200$ J/kg.K, $\lambda = 3,34.10^5$ J/kg. Nhiệt lượng nước toả ra là bao nhiêu kJ?
 # 878 | kJ
-= $Q = 2.4200.25 + 2.3,34.10^5 = 878\,000$ J.
+= Nước toả nhiệt khi nguội xuống 0 °C, rồi toả nhiệt tiếp khi đông đặc: $Q = mc\,\Delta t + \lambda m = 2.4200.25 + 3,34.10^5.2 = 210\,000 + 668\,000 = 878\,000$ J, tức là 878 kJ.
 > Để hạ nhiệt độ của 500 g nước từ 30 °C xuống 10 °C cần thả vào bao nhiêu gam nước đá ở 0 °C (làm tròn đến hàng đơn vị)? Cho $c = 4200$ J/kg.K, $\lambda = 3,34.10^5$ J/kg, bỏ qua trao đổi nhiệt với bình và môi trường.
 # 112 | g
 = $m(3,34.10^5 + 4200.10) = 0,5.4200.20$, suy ra $m \approx 0,112$ kg.
@@ -321,7 +321,7 @@ S Trong lúc nóng chảy, nhiệt lượng cung cấp làm nhiệt độ của 
 - 1150 kJ.
 - 168 kJ.
 - 2636 kJ.
-= $Q = 0,5.4200.80 + 0,5.2,3.10^6 = 1,318.10^6$ J.
+= Nước phải nóng lên đến 100 °C rồi mới hoá hơi: $Q = mc\,\Delta t + Lm = 0,5.4200.80 + 2,3.10^6.0,5 = 168\,000 + 1\,150\,000 = 1\,318\,000$ J, tức là 1318 kJ.
 ? [VD] Ấm điện 2000 W bị quên tắt sau khi nước đã sôi. Bỏ qua hao phí, $L = 2,3.10^6$ J/kg. Trong 5 phút, khối lượng nước đã hoá hơi xấp xỉ
 + 0,26 kg.
 - 0,13 kg.
@@ -381,7 +381,7 @@ D Nếu tăng công suất gấp đôi thì lượng nước hoá hơi mỗi ph�
 - $6,64.10^{-27}$ g.
 - $1,51.10^{-23}$ g.
 - $2,41.10^{-24}$ g.
-= $\dfrac{4}{6,02.10^{23}} \approx 6,64.10^{-24}$ g.
+= Một mol helium có khối lượng 4 g và chứa $N_A$ nguyên tử nên $m_0 = \dfrac{M}{N_A} = \dfrac{4}{6,02.10^{23}} \approx 6,64.10^{-24}$ g.
 ? [VD] So với 8 g khí oxygen (M = 32 g/mol), 8 g khí hydrogen (M = 2 g/mol) có số phân tử
 + gấp 16 lần.
 - bằng nhau.
@@ -393,7 +393,7 @@ D Nếu tăng công suất gấp đôi thì lượng nước hoá hơi mỗi ph�
 - $6,02.10^{23}$.
 - $1,20.10^{24}$.
 - $1,51.10^{23}$.
-= $n = \dfrac{12,395}{24,79} = 0,5$ mol.
+= Số mol khí là $n = \dfrac{12,395}{24,79} = 0,5$ mol. Số phân tử là $N = nN_A = 0,5.6,02.10^{23} = 3,01.10^{23}$.
 ! Bình 1 chứa 2 g khí hydrogen H₂ (M = 2 g/mol), bình 2 chứa 32 g khí oxygen O₂ (M = 32 g/mol). Lấy $N_A = 6,02.10^{23}$ mol⁻¹.
 D Hai bình chứa số phân tử bằng nhau. | Mỗi bình chứa 1 mol phân tử.
 D Mỗi phân tử oxygen có khối lượng gấp 16 lần phân tử hydrogen. | $\dfrac{32}{2} = 16$.
@@ -452,7 +452,7 @@ S Ở phòng 1, các phân tử không khí đứng yên. | Phân tử chuyển 
 - giảm 25%.
 - giảm 75%.
 - tăng 20%.
-= $\dfrac{V_2}{V_1} = \dfrac{1}{1,25} = 0,8$.
+= Nhiệt độ không đổi nên thể tích tỉ lệ nghịch với áp suất. Áp suất tăng 1,25 lần nên $\dfrac{V_2}{V_1} = \dfrac{1}{1,25} = 0,8$, tức là thể tích giảm 20%.
 ? [VD] Bình khí nén 40 L ở áp suất 120 atm dùng để bơm bóng bay, mỗi quả 4 L ở áp suất 1,2 atm. Coi nhiệt độ không đổi, bóng ban đầu không có khí. Số bóng bơm được nhiều nhất là
 + 990.
 - 1000.
@@ -480,7 +480,7 @@ S Khi kéo ống trở lại mặt hồ, thể tích khí lớn hơn 100 cm³. |
 = $p = \dfrac{5.2 + 2.3}{2 + 3} = 3,2$ atm.
 > Thể tích của một lượng khí giảm 20% ở nhiệt độ không đổi. Áp suất của khí tăng thêm bao nhiêu phần trăm?
 # 25 | %
-= $\dfrac{p_2}{p_1} = \dfrac{1}{0,8} = 1,25$.
+= Nhiệt độ không đổi nên áp suất tỉ lệ nghịch với thể tích. Thể tích còn 80% nên $\dfrac{p_2}{p_1} = \dfrac{1}{0,8} = 1,25$, tức là áp suất tăng thêm 25%.
 > Một bọt khí nổi từ đáy hồ lên mặt nước thì thể tích tăng gấp 3 lần. Coi nhiệt độ không đổi, áp suất khí quyển là $10^5$ Pa, mỗi mét nước gây thêm áp suất $10^4$ Pa. Hồ sâu bao nhiêu mét?
 # 20 | m
 = Áp suất ở đáy là $3.10^5$ Pa nên $h = \dfrac{2.10^5}{10^4} = 20$ m.
@@ -514,19 +514,19 @@ S Khi kéo ống trở lại mặt hồ, thể tích khí lớn hơn 100 cm³. |
 - tăng 3 lần.
 - giảm 1,5 lần.
 - tăng 100 lần.
-= $\dfrac{V_2}{V_1} = \dfrac{300}{200} = 1,5$.
+= Áp suất không đổi nên thể tích tỉ lệ thuận với nhiệt độ tuyệt đối: $\dfrac{V_2}{V_1} = \dfrac{T_2}{T_1} = \dfrac{300}{200} = 1,5$. Thể tích tăng 1,5 lần.
 ? [VD] Một lượng khí có thể tích 4 L ở 7 °C. Đun nóng đẳng áp đến khi thể tích là 5 L. Nhiệt độ khí khi đó là
 + 77 °C.
 - 8,75 °C.
 - 350 °C.
 - 57 °C.
-= $T_2 = 280.\dfrac{5}{4} = 350$ K = 77 °C.
+= Áp suất không đổi nên thể tích tỉ lệ thuận với nhiệt độ tuyệt đối: $T_2 = T_1\dfrac{V_2}{V_1} = 280.\dfrac{5}{4} = 350$ K. Đổi sang thang Celsius được $350 - 273 = 77$ °C.
 ? [VD] Hạ nhiệt độ của một lượng khí từ 127 °C xuống 27 °C ở áp suất không đổi. Thể tích khí giảm
 + 25%.
 - 75%.
 - 33%.
 - 79%.
-= $\dfrac{V_2}{V_1} = \dfrac{300}{400} = 0,75$.
+= Áp suất không đổi nên thể tích tỉ lệ thuận với nhiệt độ tuyệt đối: $\dfrac{V_2}{V_1} = \dfrac{27 + 273}{127 + 273} = \dfrac{300}{400} = 0,75$. Thể tích giảm 25%.
 ? [VD] Không khí trong căn phòng hở nóng lên từ 7 °C đến 27 °C, áp suất không đổi. Khối lượng không khí còn lại trong phòng so với ban đầu xấp xỉ
 + 93%.
 - 100%.
@@ -585,7 +585,7 @@ S Mật độ phân tử khí ở trạng thái 2 gấp 2,5 lần ở trạng th
 - 2,24 L.
 - 22,4 L.
 - 249 L.
-= $V = \dfrac{RT}{p} = \dfrac{8,31.300}{10^5} \approx 0,0249$ m³.
+= Từ $pV = nRT$ với $n = 1$ mol suy ra $V = \dfrac{RT}{p} = \dfrac{8,31.300}{10^5} \approx 0,0249$ m³, tức là 24,9 L.
 ? [VD] Khối lượng riêng của khí oxygen (M = 32 g/mol) ở 27 °C, áp suất $2,0.10^5$ Pa xấp xỉ ($R = 8,31$ J/mol.K)
 + 2,57 kg/m³.
 - 1,28 kg/m³.
@@ -619,7 +619,7 @@ S Lượng khí trong bóng là 8 mol. | $n = \dfrac{10^5.2}{8,31.300} \approx 8
 = $p = \dfrac{0,5.8,31.300}{5.10^{-3}} \approx 2,49.10^5$ Pa.
 > Khí trong xi lanh ở 27 °C bị nén đến thể tích giảm 5 lần và áp suất tăng 8 lần. Nhiệt độ của khí sau khi nén là bao nhiêu °C? Lấy $T = t + 273$.
 # 207 | °C
-= $T_2 = 300.\dfrac{8}{5} = 480$ K = 207 °C.
+= Lượng khí không đổi nên $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$. Áp suất tăng 8 lần, thể tích giảm 5 lần nên $T_2 = 300.\dfrac{8}{5} = 480$ K, tức là $480 - 273 = 207$ °C.
 > Phòng học có thể tích 50 m³, không khí trong phòng ở 27 °C và áp suất $1,0.10^5$ Pa. Khối lượng mol của không khí là 29 g/mol, $R = 8,31$ J/mol.K. Khối lượng không khí trong phòng là bao nhiêu kilôgam (làm tròn đến một chữ số sau dấu phẩy)?
 # 58,2 | kg
 = $m = \dfrac{pVM}{RT} = \dfrac{10^5.50.0,029}{8,31.300} \approx 58,2$ kg.
@@ -635,7 +635,7 @@ S Lượng khí trong bóng là 8 mol. | $n = \dfrac{10^5.2}{8,31.300} \approx 8
 - $p = \dfrac{3}{2}\mu\overline{E_đ}$.
 - $p = \dfrac{1}{3}\mu\overline{E_đ}$.
 - $p = 2\mu\overline{E_đ}$.
-= Từ $p = \dfrac{1}{3}\mu m\overline{v^2}$ và $\overline{E_đ} = \dfrac{1}{2}m\overline{v^2}$.
+= Từ $p = \dfrac{1}{3}\mu m\overline{v^2}$ và $m\overline{v^2} = 2\overline{E_đ}$ suy ra $p = \dfrac{2}{3}\mu\overline{E_đ}$.
 ? [TH] Nén chậm một lượng khí lí tưởng ở nhiệt độ không đổi. Phát biểu nào đúng?
 + Số va chạm lên mỗi đơn vị diện tích thành bình trong một giây tăng.
 - Động năng tịnh tiến trung bình của phân tử tăng.
@@ -653,13 +653,13 @@ S Lượng khí trong bóng là 8 mol. | $n = \dfrac{10^5.2}{8,31.300} \approx 8
 - $5,59.10^{-22}$ J.
 - $4,14.10^{-21}$ J.
 - $6,21.10^{-23}$ J.
-= $\dfrac{3}{2}.1,38.10^{-23}.300 = 6,21.10^{-21}$ J.
+= Đổi 27 °C = 300 K. Động năng tịnh tiến trung bình là $\overline{E_đ} = \dfrac{3}{2}kT = 1,5.1,38.10^{-23}.300 = 6,21.10^{-21}$ J.
 ? [VD] Lấy $R = 8,31$ J/mol.K. Tốc độ căn quân phương của phân tử hydrogen (M = 2 g/mol) ở 300 K xấp xỉ
 + 1934 m/s.
 - 61 m/s.
 - 1579 m/s.
 - 2735 m/s.
-= $\sqrt{\dfrac{3RT}{M}} = \sqrt{\dfrac{3.8,31.300}{0,002}} \approx 1934$ m/s.
+= Đổi 2 g/mol = 0,002 kg/mol. Tốc độ căn quân phương là $\sqrt{\overline{v^2}} = \sqrt{\dfrac{3RT}{M}} = \sqrt{\dfrac{3.8,31.300}{0,002}} \approx 1934$ m/s.
 ? [VD] Ở cùng nhiệt độ, tốc độ căn quân phương của nguyên tử helium (M = 4 g/mol) so với nguyên tử neon (M = 20 g/mol) lớn gấp
 + 2,24 lần.
 - 5 lần.
@@ -671,7 +671,7 @@ S Lượng khí trong bóng là 8 mol. | $n = \dfrac{10^5.2}{8,31.300} \approx 8
 - $2,4.10^{22}$ phân tử/m³.
 - $6,0.10^{23}$ phân tử/m³.
 - $7,2.10^{25}$ phân tử/m³.
-= $\mu = \dfrac{p}{kT} = \dfrac{10^5}{1,38.10^{-23}.300} \approx 2,4.10^{25}$.
+= Từ $p = \mu kT$ suy ra $\mu = \dfrac{p}{kT} = \dfrac{10^5}{1,38.10^{-23}.300} \approx 2,4.10^{25}$ phân tử/m³.
 ! Bình kín có thể tích không đổi chứa khí neon (M = 20 g/mol) được nung từ 27 °C đến 327 °C. Lấy $R = 8,31$ J/mol.K.
 D Động năng tịnh tiến trung bình của phân tử tăng gấp đôi. | Nhiệt độ tuyệt đối tăng từ 300 K đến 600 K.
 S Tốc độ căn quân phương của phân tử tăng gấp đôi. | Tốc độ tỉ lệ với $\sqrt{T}$ nên chỉ tăng $\sqrt{2}$ lần.
@@ -684,10 +684,10 @@ S Mọi phân tử nitrogen trong phòng chuyển động với cùng một tố
 D Khi nhiệt độ tăng đến 330 K, động năng tịnh tiến trung bình của phân tử tăng 10%. | $\dfrac{330}{300} = 1,1$.
 > Nung nóng 1 mol khí helium (khí đơn nguyên tử) từ 300 K đến 400 K. Lấy $R = 8,31$ J/mol.K. Nội năng của khí tăng thêm bao nhiêu kJ (làm tròn đến hai chữ số sau dấu phẩy)?
 # 1,25 | kJ
-= $\Delta U = \dfrac{3}{2}.8,31.100 \approx 1247$ J.
+= Nội năng của khí đơn nguyên tử chỉ gồm động năng tịnh tiến của các phân tử nên $\Delta U = \dfrac{3}{2}nR\Delta T = 1,5.1.8,31.100 \approx 1247$ J, tức là 1,25 kJ.
 > Khí lí tưởng ở 400 K có áp suất $2,0.10^5$ Pa. Lấy $k = 1,38.10^{-23}$ J/K. Mật độ phân tử khí là $x.10^{25}$ phân tử/m³. Tìm $x$ (làm tròn đến hai chữ số sau dấu phẩy).
 # 3,62 |
-= $\mu = \dfrac{2.10^5}{1,38.10^{-23}.400} \approx 3,62.10^{25}$.
+= Từ $p = \mu kT$ suy ra $\mu = \dfrac{p}{kT} = \dfrac{2.10^5}{1,38.10^{-23}.400} \approx 3,62.10^{25}$ phân tử/m³. Vậy $x \approx 3,62$.
 === 14
 ? [NB] Tại mỗi điểm trên đường sức từ, tiếp tuyến của đường sức từ có phương trùng với phương của
 + vectơ cảm ứng từ tại điểm đó.
@@ -774,13 +774,13 @@ D Nếu chỉ đổi chiều dòng điện ở một dây thì hai dây hút nha
 - 0,10 N.
 - 0,20 N.
 - 0,35 N.
-= $F = 0,2.2,5.0,4.\sin 60^\circ \approx 0,17$ N.
+= Dây hợp với vectơ cảm ứng từ góc 60° nên lực từ là $F = BIL\sin\alpha = 0,2.2,5.0,4.\sin 60^\circ \approx 0,17$ N.
 ? [VD] Đoạn dây dài 20 cm đặt vuông góc với từ trường đều 0,3 T chịu lực từ 0,12 N. Cường độ dòng điện trong dây là
 + 2,0 A.
 - 0,5 A.
 - 7,2 A.
 - 1,2 A.
-= $I = \dfrac{0,12}{0,3.0,2} = 2,0$ A.
+= Dây vuông góc với từ trường nên $F = BIL$. Suy ra $I = \dfrac{F}{BL} = \dfrac{0,12}{0,3.0,2} = 2,0$ A.
 ? [VD] Dây dẫn nằm ngang có khối lượng 20 g trên mỗi mét, mang dòng điện 5 A, lơ lửng trong từ trường đều nằm ngang vuông góc với dây. Lấy $g = 10$ m/s². Độ lớn cảm ứng từ là
 + 0,04 T.
 - 0,40 T.
@@ -802,10 +802,10 @@ S Lực từ tác dụng lên cuộn dây song song với đường sức từ. 
 = $L = \dfrac{0,3}{0,5.3} = 0,2$ m = 20 cm.
 > Thanh kim loại dài 25 cm, khối lượng 50 g đặt vuông góc trên hai ray nằm ngang trong từ trường đều thẳng đứng. Hệ số ma sát giữa thanh và ray là 0,2, $g = 10$ m/s². Khi dòng điện qua thanh là 4 A, thanh trượt đều. Cảm ứng từ có độ lớn bao nhiêu tesla?
 # 0,1 | T
-= $BIL = \mu mg$, $B = \dfrac{0,2.0,05.10}{4.0,25} = 0,1$ T.
+= Thanh trượt đều nên lực từ cân bằng với lực ma sát: $BIL = \mu mg$. Suy ra $B = \dfrac{\mu mg}{IL} = \dfrac{0,2.0,05.10}{4.0,25} = 0,1$ T.
 > Nam châm chữ U đặt trên cân điện tử, giữa hai cực là đoạn dây cố định dài 10 cm vuông góc với từ trường 0,06 T. Khi cho dòng điện chạy qua dây, số chỉ của cân tăng 2,4 g. Lấy $g = 10$ m/s². Cường độ dòng điện là bao nhiêu ampe?
 # 4 | A
-= $F = 0,0024.10 = 0,024$ N, $I = \dfrac{0,024}{0,06.0,1} = 4$ A.
+= Theo định luật 3 Newton, dây đẩy nam châm xuống một lực có độ lớn bằng lực từ tác dụng lên dây. Số chỉ tăng 2,4 g ứng với lực $F = 0,0024.10 = 0,024$ N nên $I = \dfrac{F}{BL} = \dfrac{0,024}{0,06.0,1} = 4$ A.
 === 16
 ? [NB] Hệ thức giữa các đơn vị nào đúng?
 + 1 Wb = 1 T.m².
@@ -836,7 +836,7 @@ S Lực từ tác dụng lên cuộn dây song song với đường sức từ. 
 - 0,02 V.
 - 0,53 V.
 - 4,0 V.
-= $|e| = 20.\dfrac{(8 - 2).10^{-3}}{0,3} = 0,40$ V.
+= Từ thông qua mỗi vòng tăng $8 - 2 = 6$ mWb trong 0,3 s nên $|e| = N\left|\dfrac{\Delta\Phi}{\Delta t}\right| = 20.\dfrac{6.10^{-3}}{0,3} = 0,40$ V.
 ? [VD] Vòng dây diện tích 50 cm² đặt trong từ trường đều 0,2 T. Vectơ cảm ứng từ hợp với mặt phẳng vòng dây góc 30°. Từ thông qua vòng dây có độ lớn
 + 0,50 mWb.
 - 0,87 mWb.
@@ -848,7 +848,7 @@ S Lực từ tác dụng lên cuộn dây song song với đường sức từ. 
 - 2,0 A.
 - 0,50 A.
 - 16 A.
-= $|e| = 200.\dfrac{0,5.20.10^{-4}}{0,1} = 2$ V, $I = \dfrac{2}{8} = 0,25$ A.
+= Đổi 20 cm² = $20.10^{-4}$ m². Suất điện động cảm ứng là $|e| = NS\left|\dfrac{\Delta B}{\Delta t}\right| = 200.20.10^{-4}.\dfrac{0,5}{0,1} = 2$ V. Cường độ dòng điện cảm ứng là $I = \dfrac{|e|}{R} = \dfrac{2}{8} = 0,25$ A.
 ! Một nam châm thẳng rơi thẳng đứng, dọc theo trục của một vòng dây kim loại kín nằm ngang cố định. Bỏ qua lực cản không khí.
 D Khi nam châm lại gần vòng dây, từ thông qua vòng dây có độ lớn tăng. | Từ trường tại vòng dây mạnh dần.
 D Khi lại gần vòng dây, nam châm chịu lực từ hướng lên. | Theo định luật Lenz, vòng dây chống lại sự lại gần.
@@ -864,14 +864,14 @@ D Khi khung chuyển động tịnh tiến trong vùng từ trường đều, kh
 = Mỗi giây diện tích tăng $0,2.5 = 1$ m² nên $|e| = 0,4.1 = 0,4$ V.
 > Cuộn dây kín 100 vòng, diện tích mỗi vòng 10 cm², điện trở 2 Ω, đặt vuông góc với từ trường đều 0,5 T. Khi từ trường giảm đều về 0, điện lượng chạy qua cuộn dây là bao nhiêu milicoulomb?
 # 25 | mC
-= $q = I\Delta t = \dfrac{N|\Delta\Phi|}{R} = \dfrac{100.0,5.10^{-3}}{2} = 0,025$ C.
+= Đổi 10 cm² = $10^{-3}$ m². Dòng điện cảm ứng là $I = \dfrac{N|\Delta\Phi|}{R\Delta t}$ nên điện lượng là $q = I\Delta t = \dfrac{N|\Delta\Phi|}{R} = \dfrac{100.0,5.10^{-3}}{2} = 0,025$ C, tức là 25 mC.
 === 17
 ? [NB] Mạng điện xoay chiều có tần số 50 Hz. Chu kì của dòng điện là
 + 0,02 s.
 - 0,01 s.
 - 0,05 s.
 - 50 s.
-= $T = \dfrac{1}{f} = 0,02$ s.
+= Chu kì là nghịch đảo của tần số: $T = \dfrac{1}{f} = \dfrac{1}{50} = 0,02$ s.
 ? [NB] Suất điện động xoay chiều có giá trị cực đại $E_0$. Giá trị hiệu dụng của nó là
 + $\dfrac{E_0}{\sqrt{2}}$.
 - $\dfrac{E_0}{2}$.
@@ -895,19 +895,19 @@ D Khi khung chuyển động tịnh tiến trong vùng từ trường đều, kh
 - 66,6 V.
 - 30,0 V.
 - 942 V.
-= $E_0 = NBS\omega = 50.0,2.0,03.100\pi \approx 94,2$ V.
+= Đổi 300 cm² = 0,03 m². Suất điện động cực đại là $E_0 = NBS\omega = 50.0,2.0,03.100\pi \approx 94,2$ V.
 ? [VD] Mắc điện trở 48,4 Ω vào điện áp xoay chiều có giá trị hiệu dụng 220 V. Công suất toả nhiệt trên điện trở là
 + 1000 W.
 - 2000 W.
 - 500 W.
 - 1414 W.
-= $P = \dfrac{U^2}{R} = \dfrac{220^2}{48,4} = 1000$ W.
+= Công suất toả nhiệt tính theo giá trị hiệu dụng của điện áp: $P = \dfrac{U^2}{R} = \dfrac{220^2}{48,4} = 1000$ W.
 ? [VD] Dòng điện $i = I_0\cos\left(\dfrac{2\pi}{T}t\right)$. Tại thời điểm $t = \dfrac{T}{6}$, cường độ dòng điện bằng
 + $\dfrac{I_0}{2}$.
 - $\dfrac{I_0}{\sqrt{2}}$.
 - $\dfrac{I_0\sqrt{3}}{2}$.
 - 0.
-= $\cos\dfrac{\pi}{3} = \dfrac{1}{2}$.
+= Thay $t = \dfrac{T}{6}$ vào biểu thức: $i = I_0\cos\left(\dfrac{2\pi}{T}.\dfrac{T}{6}\right) = I_0\cos\dfrac{\pi}{3} = \dfrac{I_0}{2}$.
 ! Đặt điện áp $u = 100\sqrt{2}\cos(100\pi t)$ (V) vào hai đầu điện trở 50 Ω.
 D Cường độ dòng điện hiệu dụng qua điện trở là 2 A. | $\dfrac{100}{50} = 2$ A.
 D Cường độ dòng điện cực đại là $2\sqrt{2}$ A. | $I_0 = I\sqrt{2}$.
@@ -923,7 +923,7 @@ S Stato đứng yên nên từ thông qua các cuộn dây của stato không đ
 = $P = \dfrac{220^2}{44} = 1100$ W; $t = \dfrac{1,5.4200.80}{1100} \approx 458$ s ≈ 7,6 phút.
 > Dòng điện xoay chiều qua điện trở 25 Ω toả nhiệt với công suất trung bình 100 W. Cường độ dòng điện cực đại là bao nhiêu ampe (làm tròn đến hai chữ số sau dấu phẩy)?
 # 2,83 | A
-= $I = \sqrt{\dfrac{100}{25}} = 2$ A, $I_0 = 2\sqrt{2} \approx 2,83$ A.
+= Từ $P = I^2R$ suy ra cường độ hiệu dụng là $I = \sqrt{\dfrac{100}{25}} = 2$ A. Cường độ cực đại là $I_0 = I\sqrt{2} = 2\sqrt{2} \approx 2,83$ A.
 === 18
 ? [NB] Máy biến áp lí tưởng có số vòng cuộn sơ cấp $N_1$, cuộn thứ cấp $N_2$. Hệ thức đúng giữa các điện áp hiệu dụng là
 + $\dfrac{U_1}{U_2} = \dfrac{N_1}{N_2}$.
@@ -960,13 +960,13 @@ S Stato đứng yên nên từ thông qua các cuộn dây của stato không đ
 - 0,12 A.
 - 0,6 A.
 - 5,0 A.
-= $\dfrac{I_2}{I_1} = \dfrac{N_1}{N_2} = 5$.
+= Máy biến áp lí tưởng có cường độ dòng điện tỉ lệ nghịch với số vòng dây: $I_2 = I_1\dfrac{N_1}{N_2} = 0,6.\dfrac{500}{100} = 3,0$ A.
 ? [VD] Truyền công suất 2 MW dưới điện áp hiệu dụng 50 kV trên đường dây có điện trở tổng cộng 10 Ω, hệ số công suất bằng 1. Công suất hao phí trên đường dây là
 + 16 kW.
 - 0,4 kW.
 - 160 kW.
 - 40 kW.
-= $I = \dfrac{2.10^6}{5.10^4} = 40$ A, $\Delta P = 40^2.10 = 16\,000$ W.
+= Cường độ dòng điện trên dây là $I = \dfrac{P}{U} = \dfrac{2.10^6}{5.10^4} = 40$ A. Công suất hao phí là $\Delta P = I^2R = 40^2.10 = 16\,000$ W, tức là 16 kW.
 ! Máy biến áp lí tưởng có cuộn sơ cấp 1100 vòng nối với điện áp xoay chiều hiệu dụng 220 V, tần số 50 Hz. Cuộn thứ cấp 60 vòng nối với điện trở 6 Ω.
 D Điện áp hiệu dụng ở cuộn thứ cấp là 12 V. | $220.\dfrac{60}{1100} = 12$ V.
 D Cường độ dòng điện hiệu dụng qua điện trở là 2 A. | $\dfrac{12}{6} = 2$ A.
@@ -974,7 +974,7 @@ D Cường độ dòng điện hiệu dụng ở cuộn sơ cấp xấp xỉ 0,1
 S Tần số dòng điện ở cuộn thứ cấp nhỏ hơn 50 Hz. | Máy biến áp không làm thay đổi tần số.
 > Cần truyền công suất 500 kW trên đường dây có điện trở tổng cộng 8 Ω, hệ số công suất bằng 1, sao cho hao phí bằng 5% công suất truyền đi. Điện áp hiệu dụng ở nơi phát là bao nhiêu kV (làm tròn đến hai chữ số sau dấu phẩy)?
 # 8,94 | kV
-= $I = \sqrt{\dfrac{25\,000}{8}} \approx 55,9$ A, $U = \dfrac{5.10^5}{55,9} \approx 8,94.10^3$ V.
+= Công suất hao phí là $\Delta P = 0,05.500 = 25$ kW. Từ $\Delta P = I^2R$ suy ra $I = \sqrt{\dfrac{25\,000}{8}} \approx 55,9$ A. Điện áp ở nơi phát là $U = \dfrac{P}{I} = \dfrac{5.10^5}{55,9} \approx 8,94.10^3$ V, tức là 8,94 kV.
 > Đường dây 110 kV truyền công suất 22 MW, điện trở tổng cộng 5 Ω, hệ số công suất bằng 1. Hao phí trên đường dây chiếm bao nhiêu phần trăm công suất truyền đi (làm tròn đến hai chữ số sau dấu phẩy)?
 # 0,91 | %
 = $I = 200$ A, $\Delta P = 200^2.5 = 0,2$ MW, tỉ lệ $\dfrac{0,2}{22} \approx 0,91\%$.
@@ -1020,7 +1020,7 @@ S Tần số dòng điện ở cuộn thứ cấp nhỏ hơn 50 Hz. | Máy biế
 - 3,3 cm.
 - 27 cm.
 - 3,0 m.
-= $\lambda = \dfrac{3.10^8}{9.10^8} \approx 0,33$ m.
+= Đổi 900 MHz = $9.10^8$ Hz. Bước sóng là $\lambda = \dfrac{c}{f} = \dfrac{3.10^8}{9.10^8} \approx 0,33$ m, tức là 33 cm.
 ! Trạm phát 5G dùng sóng điện từ tần số 3,5 GHz, liên lạc với điện thoại cách trạm 1,5 km. Lấy $c = 3.10^8$ m/s.
 D Bước sóng của sóng xấp xỉ 8,6 cm. | $\dfrac{3.10^8}{3,5.10^9} \approx 0,086$ m.
 D Tín hiệu đi từ trạm đến điện thoại mất 5 μs. | $\dfrac{1500}{3.10^8} = 5.10^{-6}$ s.
@@ -1056,7 +1056,7 @@ D Sóng này là sóng ngang. | Mọi sóng điện từ đều là sóng ngang.
 - 82
 - 206
 - 288
-= $N = 206 - 82 = 124$.
+= Số neutron bằng số khối trừ đi số proton: $N = A - Z = 206 - 82 = 124$.
 ? [TH] So với hạt nhân $\nuc{16}{8}{O}$, hạt nhân $\nuc{17}{8}{O}$ có nhiều hơn
 + 1 neutron.
 - 1 proton.
@@ -1080,13 +1080,13 @@ D Sóng này là sóng ngang. | Mọi sóng điện từ đều là sóng ngang.
 - 8 lần.
 - 4 lần.
 - $2\sqrt{2}$ lần.
-= $\left(\dfrac{64}{8}\right)^{1/3} = 2$.
+= Bán kính hạt nhân tỉ lệ với $A^{1/3}$ nên tỉ số hai bán kính là $\left(\dfrac{64}{8}\right)^{1/3} = 8^{1/3} = 2$.
 ? [VD] Đồng trong tự nhiên gồm 73% nguyên tử có khối lượng coi bằng 63 u và 27% nguyên tử có khối lượng coi bằng 65 u. Khối lượng nguyên tử trung bình của đồng là
 + 63,54 u.
 - 64,00 u.
 - 64,46 u.
 - 63,27 u.
-= $0,73.63 + 0,27.65 = 63,54$ u.
+= Khối lượng trung bình tính theo tỉ lệ phần trăm của mỗi đồng vị: $0,73.63 + 0,27.65 = 63,54$ u.
 ? [VD] Lấy $N_A = 6,02.10^{23}$ mol⁻¹, khối lượng mol của $\nuc{4}{2}{He}$ là 4 g/mol. Số proton có trong 2 g $\nuc{4}{2}{He}$ là
 + $6,02.10^{23}$.
 - $3,01.10^{23}$.
@@ -1105,13 +1105,13 @@ S Hai đồng vị có tính chất hoá học khác hẳn nhau. | Cùng số el
 D Khối lượng mol trung bình của uranium tự nhiên gần bằng 238 g/mol. | $0,993.238 + 0,007.235 \approx 237,98$.
 > Hạt nhân $\nuc{197}{79}{Au}$ có bao nhiêu neutron?
 # 118 |
-= $N = 197 - 79 = 118$.
+= Số neutron bằng số khối trừ đi số proton: $N = A - Z = 197 - 79 = 118$.
 > Bán kính hạt nhân tính theo $R = 1,2.10^{-15}A^{1/3}$ (m). Bán kính của hạt nhân có số khối 125 là $x.10^{-15}$ m. Tìm $x$.
 # 6 |
-= $1,2.125^{1/3} = 1,2.5 = 6$.
+= Vì $125 = 5^3$ nên $125^{1/3} = 5$. Bán kính là $R = 1,2.10^{-15}.5 = 6.10^{-15}$ m, tức là $x = 6$.
 > Lấy $N_A = 6,02.10^{23}$ mol⁻¹, khối lượng mol của $\nuc{238}{92}{U}$ là 238 g/mol. Số nguyên tử có trong 1 g $\nuc{238}{92}{U}$ là $x.10^{21}$. Tìm $x$ (làm tròn đến hai chữ số sau dấu phẩy).
 # 2,53 |
-= $N = \dfrac{1}{238}.6,02.10^{23} \approx 2,53.10^{21}$.
+= Số nguyên tử bằng số mol nhân với số Avogadro: $N = \dfrac{m}{M}N_A = \dfrac{1}{238}.6,02.10^{23} \approx 2,53.10^{21}$ nên $x \approx 2,53$.
 === 22
 ? [NB] Hệ thức Einstein giữa năng lượng $E$ và khối lượng $m$ là
 + $E = mc^2$.
@@ -1136,13 +1136,13 @@ D Khối lượng mol trung bình của uranium tự nhiên gần bằng 238 g/m
 - proton.
 - electron.
 - positron.
-= $A = 9 + 4 - 12 = 1$, $Z = 4 + 2 - 6 = 0$.
+= Theo định luật bảo toàn số khối và điện tích, hạt X có $A = 9 + 4 - 12 = 1$ và $Z = 4 + 2 - 6 = 0$. Đó là neutron.
 ? [TH] Cho phản ứng $\nuc{1}{1}{H} + \nuc{7}{3}{Li} \to 2X$. Hạt nhân X là
 + $\nuc{4}{2}{He}$.
 - $\nuc{3}{2}{He}$.
 - $\nuc{2}{1}{H}$.
 - $\nuc{3}{1}{H}$.
-= $2A = 8$, $2Z = 4$.
+= Theo định luật bảo toàn số khối và điện tích, $2A = 1 + 7 = 8$ và $2Z = 1 + 3 = 4$. Suy ra $A = 4$, $Z = 2$, tức là $\nuc{4}{2}{He}$.
 ? [TH] Năng lượng liên kết riêng của $\nuc{2}{1}{H}$, $\nuc{4}{2}{He}$, $\nuc{56}{26}{Fe}$, $\nuc{235}{92}{U}$ lần lượt là 1,1; 7,1; 8,8; 7,6 MeV/nucleon. Hạt nhân bền vững nhất là
 + $\nuc{56}{26}{Fe}$.
 - $\nuc{235}{92}{U}$.
@@ -1178,7 +1178,7 @@ D Khối lượng mol trung bình của uranium tự nhiên gần bằng 238 g/m
 - $1,49.10^{-13}$ J.
 - $5,82.10^{15}$ J.
 - $9,32.10^{-10}$ J.
-= $931,5.1,6.10^{-13} \approx 1,49.10^{-10}$ J.
+= Khối lượng 1 u ứng với năng lượng nghỉ $E = mc^2 = 931,5$ MeV. Đổi sang đơn vị jun được $931,5.1,6.10^{-13} \approx 1,49.10^{-10}$ J.
 ! Cho phản ứng $\nuc{2}{1}{H} + \nuc{2}{1}{H} \to \nuc{3}{2}{He} + \nuc{1}{0}{n}$. Khối lượng của $\nuc{2}{1}{H}$, $\nuc{3}{2}{He}$, $\nuc{1}{0}{n}$ lần lượt là 2,0136 u; 3,0149 u; 1,0087 u. Lấy 1 u = 931,5 MeV/c².
 D Số nucleon và điện tích đều được bảo toàn trong phản ứng. | $2 + 2 = 3 + 1$ và $1 + 1 = 2 + 0$.
 D Phản ứng toả năng lượng. | Tổng khối lượng giảm từ 4,0272 u xuống 4,0236 u.
@@ -1199,7 +1199,7 @@ D Tổng số nucleon của các hạt sau phản ứng là 7. | $3 + 4 = 7$, b�
 = $235 + 1 = 141 + 92 + x$, suy ra $x = 3$.
 > Năng lượng liên kết của hạt nhân $\nuc{4}{2}{He}$ là 28,3 MeV. Lấy $N_A = 6,02.10^{23}$ mol⁻¹, 1 MeV = $1,6.10^{-13}$ J, khối lượng mol của helium là 4 g/mol. Năng lượng toả ra khi tạo thành 1 g helium từ các proton và neutron riêng rẽ là $x.10^{11}$ J. Tìm $x$ (làm tròn đến hai chữ số sau dấu phẩy).
 # 6,81 |
-= $\dfrac{6,02.10^{23}}{4}.28,3.1,6.10^{-13} \approx 6,81.10^{11}$ J.
+= Trong 1 g helium có $\dfrac{N_A}{4}$ hạt nhân, mỗi hạt nhân tạo thành toả năng lượng bằng năng lượng liên kết: $\dfrac{6,02.10^{23}}{4}.28,3.1,6.10^{-13} \approx 6,81.10^{11}$ J. Vậy $x \approx 6,81$.
 > Hạt nhân $\nuc{56}{26}{Fe}$ có khối lượng 55,9207 u. Cho $m_p = 1,0073$ u, $m_n = 1,0087$ u, 1 u = 931,5 MeV/c². Năng lượng liên kết riêng của hạt nhân là bao nhiêu MeV/nucleon (làm tròn đến hai chữ số sau dấu phẩy)?
 # 8,82 | MeV/nucleon
 = $\Delta m = 56,4508 - 55,9207 = 0,5301$ u, $\dfrac{0,5301.931,5}{56} \approx 8,82$ MeV/nucleon.
@@ -1245,7 +1245,7 @@ D Tổng số nucleon của các hạt sau phản ứng là 7. | $3 + 4 = 7$, b�
 - $\dfrac{1}{3}$.
 - $\dfrac{1}{6}$.
 - $\dfrac{7}{8}$.
-= $\left(\dfrac{1}{2}\right)^3 = \dfrac{1}{8}$.
+= Sau mỗi chu kì bán rã, số hạt nhân còn lại một nửa. Sau ba chu kì, phần còn lại là $\left(\dfrac{1}{2}\right)^3 = \dfrac{1}{8}$.
 ? [VD] Độ phóng xạ của một mẫu giảm từ 800 Bq xuống 100 Bq trong 18 giờ. Chu kì bán rã của chất phóng xạ là
 + 6 giờ.
 - 2,25 giờ.
@@ -1269,7 +1269,7 @@ D Tổng số nucleon của các hạt sau phản ứng là 7. | $3 + 4 = 7$, b�
 - 75,0%.
 - 50,0%.
 - 29,3%.
-= $2^{-0,5} \approx 0,707$.
+= Sau thời gian $t = 0,5T$, phần còn lại là $2^{-\frac{t}{T}} = 2^{-0,5} \approx 0,707$, tức là 70,7%.
 ! Radon $\nuc{222}{86}{Rn}$ là khí phóng xạ α, chu kì bán rã 3,8 ngày. Ban đầu có 100 g radon trong bình kín.
 D Hạt nhân con là $\nuc{218}{84}{Po}$. | Số khối giảm 4, số proton giảm 2.
 D Sau 7,6 ngày, còn lại 25% số hạt nhân radon. | 7,6 ngày là 2 chu kì bán rã.
@@ -1354,7 +1354,7 @@ S Mọi tia do nguồn phát ra đều bị lệch trong từ trường. | Tia �
 - 28,6%.
 - 65%.
 - 30%.
-= $\dfrac{1050}{3000} = 0,35$.
+= Hiệu suất bằng công suất điện chia cho công suất nhiệt: $H = \dfrac{1050}{3000} = 0,35$, tức là 35%.
 ! Nhà máy điện hạt nhân có công suất điện 900 MW, hiệu suất 30%. Phân hạch hoàn toàn 1 kg uranium 235 toả $8,2.10^{13}$ J.
 D Công suất nhiệt của lò là 3000 MW. | $\dfrac{900}{0,3} = 3000$ MW.
 D Trong một ngày, lò toả nhiệt lượng $2,592.10^{14}$ J. | $3.10^9.86\,400 = 2,592.10^{14}$ J.

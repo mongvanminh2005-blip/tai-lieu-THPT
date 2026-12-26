@@ -60,7 +60,7 @@ const BANK2 = String.raw`
 = Nén khí là làm giảm khoảng trống giữa các phân tử, kích thước phân tử không đổi.
 > Khối lượng mol của nước là 18 g/mol, $N_A = 6,02.10^{23}$ mol⁻¹. Số phân tử nước trong 9 g nước là $x.10^{23}$. Tìm $x$.
 # 3,01 |
-= $N = \dfrac{9}{18}.6,02.10^{23} = 3,01.10^{23}$.
+= Số mol nước là $n = \dfrac{9}{18} = 0,5$ mol. Số phân tử là $N = nN_A = 0,5.6,02.10^{23} = 3,01.10^{23}$ nên $x = 3,01$.
 
 === 2
 ? [TH] Trường hợp nào nội năng của vật tăng nhờ thực hiện công?
@@ -77,7 +77,7 @@ const BANK2 = String.raw`
 = Thể tích không đổi nên $A = 0$, toàn bộ nhiệt nhận được làm tăng nội năng.
 > Người ta thực hiện công 150 J để nén khí trong xi lanh. Khí toả ra môi trường nhiệt lượng 40 J. Nội năng của khí tăng bao nhiêu jun?
 # 110 | J
-= $\Delta U = A + Q = 150 - 40 = 110$ J.
+= Khí nhận công nên $A = 150$ J, toả nhiệt nên $Q = -40$ J. Theo định luật 1 của nhiệt động lực học, $\Delta U = A + Q = 150 - 40 = 110$ J.
 > Khí trong xi lanh nhận nhiệt lượng 500 J và nội năng tăng 320 J. Độ lớn công mà khí thực hiện là bao nhiêu jun?
 # 180 | J
 = $A = \Delta U - Q = 320 - 500 = -180$ J, tức là khí sinh công 180 J.
@@ -100,7 +100,7 @@ const BANK2 = String.raw`
 - 573 °C.
 - −27 °C.
 - 127 °C.
-= $t = 300 - 273 = 27$ °C.
+= Từ $T = t + 273$ suy ra $t = T - 273 = 300 - 273 = 27$ °C.
 ? [TH] Thang nhiệt độ Celsius chọn hai mốc nào ở áp suất tiêu chuẩn?
 + Nước đá đang tan là 0 °C và nước sôi là 100 °C.
 - Nước đá đang tan là 32 °C và nước sôi là 212 °C.
@@ -114,7 +114,7 @@ D Quá trình truyền nhiệt dừng lại khi hai vật có cùng nhiệt đ�
 D Nhiệt độ ban đầu của vật A là 353 K. | $T = 80 + 273 = 353$ K.
 > Nitrogen lỏng sôi ở 77 K dưới áp suất tiêu chuẩn. Nhiệt độ này là bao nhiêu °C? Lấy $T = t + 273$.
 # -196 | °C
-= $t = 77 - 273 = -196$ °C.
+= Từ $T = t + 273$ suy ra $t = T - 273 = 77 - 273 = -196$ °C.
 
 === 4
 ? [VD] Cần nhiệt lượng 11,4 kJ để làm nóng 0,3 kg một kim loại từ 20 °C lên 120 °C. Nhiệt dung riêng của kim loại đó là
@@ -156,7 +156,7 @@ D Giá trị đo được xấp xỉ $3,33.10^5$ J/kg. | $\lambda = \dfrac{18\,0
 S Nếu không trừ phần nước đá tan do nhận nhiệt từ phòng thì $\lambda$ tính được lớn hơn giá trị thực. | Khối lượng tan bị tính dư nên $\lambda = Q/m$ tính được nhỏ hơn.
 > Tính nhiệt lượng (theo kJ) để biến 0,5 kg nước đá ở −20 °C thành nước ở 0 °C. Cho nhiệt dung riêng của nước đá 2100 J/kg.K, $\lambda = 3,3.10^5$ J/kg.
 # 186 | kJ
-= $Q = 0,5.2100.20 + 0,5.3,3.10^5 = 21\,000 + 165\,000 = 186\,000$ J.
+= Nước đá phải nóng lên đến 0 °C rồi mới nóng chảy: $Q = mc\,\Delta t + \lambda m = 0,5.2100.20 + 3,3.10^5.0,5 = 21\,000 + 165\,000 = 186\,000$ J, tức là 186 kJ.
 
 === 6
 ? [NB] Nhiệt hoá hơi riêng của một chất lỏng là nhiệt lượng cần để
@@ -182,16 +182,16 @@ S Nếu không trừ phần nước đá tan do nhận nhiệt từ phòng thì 
 - 23 kJ.
 - 2,3 MJ.
 - 460 kJ.
-= $Q = Lm = 2,3.10^6.0,1 = 2,3.10^5$ J.
+= Nước đã ở 100 °C nên chỉ cần nhiệt lượng để hoá hơi: $Q = Lm = 2,3.10^6.0,1 = 2,3.10^5$ J, tức là 230 kJ.
 ? [VD] Cho $c = 4200$ J/kg.K, $L = 2,3.10^6$ J/kg. Nhiệt lượng để biến 1 kg nước ở 20 °C thành hơi hoàn toàn ở 100 °C là
 + 2636 kJ.
 - 2300 kJ.
 - 336 kJ.
 - 1964 kJ.
-= $Q = 4200.80 + 2,3.10^6 = 336\,000 + 2\,300\,000 = 2\,636\,000$ J.
+= Nước phải nóng lên đến 100 °C rồi mới hoá hơi: $Q = mc\,\Delta t + Lm = 1.4200.80 + 2,3.10^6.1 = 336\,000 + 2\,300\,000 = 2\,636\,000$ J, tức là 2636 kJ.
 > Ấm điện 1150 W đang đun nước sôi ở 100 °C. Bỏ qua hao phí, $L = 2,3.10^6$ J/kg. Thời gian để 0,1 kg nước hoá hơi là bao nhiêu giây?
 # 200 | s
-= $\tau = \dfrac{2,3.10^6.0,1}{1150} = 200$ s.
+= Nước đang sôi nên toàn bộ nhiệt lượng ấm toả ra dùng để hoá hơi: $P\tau = Lm$. Suy ra $\tau = \dfrac{Lm}{P} = \dfrac{2,3.10^6.0,1}{1150} = 200$ s.
 > Bếp điện cung cấp nhiệt với công suất 2300 W cho nồi nước đang sôi. Lấy $L = 2,3.10^6$ J/kg. Trong 1 phút có bao nhiêu gam nước hoá hơi?
 # 60 | g
 = $m = \dfrac{2300.60}{2,3.10^6} = 0,06$ kg = 60 g.
@@ -225,7 +225,7 @@ D Khi nhiệt độ không khí tăng, các hạt khói chuyển động nhanh h
 = $n = \dfrac{m}{M} = \dfrac{11}{44} = 0,25$ mol.
 > Một bình chứa 0,2 mol khí. Số phân tử khí trong bình là $x.10^{23}$. Lấy $N_A = 6,02.10^{23}$ mol⁻¹. Tìm $x$ (làm tròn đến một chữ số sau dấu phẩy).
 # 1,2 |
-= $N = 0,2.6,02.10^{23} = 1,204.10^{23}$.
+= Số phân tử bằng số mol nhân với số Avogadro: $N = nN_A = 0,2.6,02.10^{23} = 1,204.10^{23}$ nên $x \approx 1,2$.
 
 === 9
 ? [VD] Khi nén đẳng nhiệt, thể tích khí giảm 4 L thì áp suất tăng từ 1 atm lên 1,5 atm. Thể tích ban đầu của khí là
@@ -247,7 +247,7 @@ D Khi nhiệt độ không khí tăng, các hạt khói chuyển động nhanh h
 - 4,4 lần.
 - 1,1 lần.
 - 2,0 lần.
-= $\dfrac{T_2}{T_1} = \dfrac{348}{290} = 1,2$.
+= Áp suất không đổi nên thể tích tỉ lệ thuận với nhiệt độ tuyệt đối: $\dfrac{V_2}{V_1} = \dfrac{T_2}{T_1} = \dfrac{75 + 273}{17 + 273} = \dfrac{348}{290} = 1,2$.
 ? [TH] Trong hệ toạ độ $(p, V)$ với $V$ là trục hoành, đường đẳng áp là đường thẳng
 + song song với trục $OV$.
 - song song với trục $Op$.
@@ -273,7 +273,7 @@ D Khi nhiệt độ không khí tăng, các hạt khói chuyển động nhanh h
 - 1,0 atm.
 - 2,25 atm.
 - 3,0 atm.
-= $p_2 = \dfrac{p_1V_1T_2}{T_1V_2} = \dfrac{2.6.400}{300.4} = 4$ atm.
+= Lượng khí không đổi nên $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$. Suy ra $p_2 = \dfrac{p_1V_1T_2}{T_1V_2} = \dfrac{2.6.400}{300.4} = 4$ atm.
 
 === 12
 ? [NB] Hằng số Boltzmann liên hệ với $R$ và $N_A$ theo hệ thức
@@ -281,7 +281,7 @@ D Khi nhiệt độ không khí tăng, các hạt khói chuyển động nhanh h
 - $k = RN_A$
 - $k = \dfrac{N_A}{R}$
 - $k = R + N_A$
-= $k = \dfrac{8,31}{6,02.10^{23}} \approx 1,38.10^{-23}$ J/K.
+= Hằng số $R$ tính cho 1 mol khí, còn $k$ tính cho một phân tử nên $k = \dfrac{R}{N_A} = \dfrac{8,31}{6,02.10^{23}} \approx 1,38.10^{-23}$ J/K.
 ? [TH] Hai bình chứa khí hydrogen và oxygen ở cùng nhiệt độ. So với phân tử oxygen, phân tử hydrogen có
 + cùng động năng tịnh tiến trung bình và tốc độ căn quân phương lớn hơn.
 - động năng tịnh tiến trung bình lớn hơn và cùng tốc độ.
@@ -323,7 +323,7 @@ D Chiều của đường sức tại một điểm là chiều từ cực Nam �
 - 0,8 N.
 - 0,02 N.
 - 2,0 N.
-= $F = BIL = 0,1.4.0,5 = 0,2$ N.
+= Dây vuông góc với từ trường nên $\sin\alpha = 1$ và $F = BIL = 0,1.4.0,5 = 0,2$ N.
 
 === 16
 ? [TH] Từ thông qua một khung dây phẳng đặt trong từ trường đều có độ lớn cực đại khi mặt phẳng khung
@@ -351,19 +351,19 @@ D Chiều của đường sức tại một điểm là chiều từ cực Nam �
 - 220 V.
 - 156 V.
 - 440 V.
-= $U_0 = U\sqrt{2} = 220\sqrt{2} \approx 311$ V.
+= Giá trị cực đại gấp $\sqrt{2}$ lần giá trị hiệu dụng: $U_0 = U\sqrt{2} = 220\sqrt{2} \approx 311$ V.
 ? [NB] Dòng điện xoay chiều là dòng điện có
 + cường độ biến thiên điều hoà theo thời gian.
 - chiều không đổi, cường độ thay đổi.
 - cường độ và chiều không đổi.
 - cường độ tăng đều theo thời gian.
-= $i = I_0\cos(\omega t + \varphi)$.
+= Biểu thức của dòng điện xoay chiều là $i = I_0\cos(\omega t + \varphi)$, tức là cường độ biến thiên điều hoà theo thời gian.
 > Máy phát điện xoay chiều một pha có 2 cặp cực. Để phát dòng điện tần số 50 Hz, rôto phải quay với tốc độ bao nhiêu vòng/giây?
 # 25 | vòng/s
 = $n = \dfrac{f}{p} = \dfrac{50}{2} = 25$ vòng/giây.
 > Đặt điện áp xoay chiều có giá trị hiệu dụng 100 V vào hai đầu điện trở 50 Ω. Nhiệt lượng toả ra trong 1 phút là bao nhiêu kJ?
 # 12 | kJ
-= $Q = \dfrac{U^2}{R}t = \dfrac{100^2}{50}.60 = 12\,000$ J.
+= Đổi 1 phút = 60 s. Nhiệt lượng toả ra tính theo giá trị hiệu dụng: $Q = \dfrac{U^2}{R}t = \dfrac{100^2}{50}.60 = 12\,000$ J, tức là 12 kJ.
 
 === 18
 ? [NB] Máy biến áp là thiết bị dùng để
@@ -439,7 +439,7 @@ D Sóng này mang theo năng lượng. | Anten thu nhận được một phần 
 - $\nuc{14}{13}{Al}$
 - $\nuc{13}{14}{Al}$
 - $\nuc{27}{14}{Al}$
-= $A = 13 + 14 = 27$, $Z = 13$.
+= Số hiệu nguyên tử bằng số proton: $Z = 13$. Số khối bằng tổng số proton và số neutron: $A = 13 + 14 = 27$. Kí hiệu là $\nuc{27}{13}{Al}$.
 ? [NB] Hạt nhân $\nuc{56}{26}{Fe}$ có bao nhiêu nucleon?
 + 56
 - 26
@@ -453,7 +453,7 @@ D Hai nguyên tử trung hoà tương ứng có cùng số electron. | Số elec
 S Khối lượng nguyên tử trung bình của chlorine xấp xỉ 36,5 u. | $0,75.35 + 0,25.37 = 35,5$ u.
 > Hạt nhân $\nuc{238}{92}{U}$ có số neutron nhiều hơn số proton bao nhiêu hạt?
 # 54 | hạt
-= $N = 238 - 92 = 146$; $146 - 92 = 54$.
+= Hạt nhân có 92 proton và $238 - 92 = 146$ neutron. Số neutron nhiều hơn số proton là $146 - 92 = 54$ hạt.
 
 === 22
 ? [TH] Phản ứng hạt nhân toả năng lượng khi tổng khối lượng các hạt trước phản ứng
@@ -467,7 +467,7 @@ S Khối lượng nguyên tử trung bình của chlorine xấp xỉ 36,5 u. | $
 - neutron.
 - electron.
 - hạt α.
-= $A = 14 + 4 - 17 = 1$, $Z = 7 + 2 - 8 = 1$: hạt nhân $\nuc{1}{1}{H}$.
+= Theo định luật bảo toàn số khối và điện tích, hạt $X$ có $A = 14 + 4 - 17 = 1$ và $Z = 7 + 2 - 8 = 1$. Đó là $\nuc{1}{1}{H}$, tức là proton.
 > Trong một phản ứng hạt nhân, tổng khối lượng các hạt giảm 0,02 u. Lấy 1 u = 931,5 MeV/c². Năng lượng toả ra là bao nhiêu MeV (làm tròn đến một chữ số sau dấu phẩy)?
 # 18,6 | MeV
 = $W = 0,02.931,5 = 18,63$ MeV.

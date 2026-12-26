@@ -49,7 +49,7 @@ nhiet: String.raw`
 - 0 °C
 - 273,15 °C
 - −100 °C
-= $t = T - 273{,}15 = -273{,}15$ °C.
+= Nhiệt độ không tuyệt đối là 0 K. Đổi sang thang Celsius: $t = T - 273,15 = 0 - 273,15 = -273,15$ °C.
 ? [NB] Nhiệt nóng chảy riêng của một chất là nhiệt lượng cần để
 + làm 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
 - làm 1 kg chất đó tăng thêm 1 K.
@@ -116,7 +116,7 @@ nhiet: String.raw`
 - 5,6 phút.
 - 8,8 phút.
 - 4,5 phút.
-= $Q = 1,5.4200.80 = 504\,000$ J; $\tau = \dfrac{Q}{HP} = \dfrac{504\,000}{0,8.1500} = 420$ s = 7 phút.
+= Nước nhận nhiệt lượng $Q = mc\,\Delta t = 1,5.4200.80 = 504\,000$ J. Chỉ 80% công suất của ấm có ích nên thời gian đun là $\tau = \dfrac{Q}{HP} = \dfrac{504\,000}{0,8.1500} = 420$ s, tức là 7 phút.
 
 ! Dùng bếp có công suất toả nhiệt 200 W đun 0,2 kg nước đá từ −10 °C. Bỏ qua hao phí nhiệt. Cho nhiệt dung riêng của nước đá 2100 J/kg.K, của nước 4200 J/kg.K; $\lambda = 3,3.10^5$ J/kg; $L = 2,3.10^6$ J/kg.
 D Nhiệt lượng để nước đá tăng từ −10 °C lên 0 °C là 4200 J. | $Q = 0,2.2100.10 = 4200$ J.
@@ -144,7 +144,7 @@ S Do bỏ qua nhiệt truyền ra bình và môi trường, giá trị đo đư�
 = $Q = 0,5.880.100 = 44\,000$ J = 44 kJ.
 > Nhiệt độ cơ thể người khoẻ mạnh khoảng 37 °C. Nhiệt độ này bằng bao nhiêu kelvin? Lấy $T = t + 273$.
 # 310 | K
-= $T = 37 + 273 = 310$ K.
+= Đổi từ thang Celsius sang thang Kelvin thì cộng thêm 273: $T = 37 + 273 = 310$ K.
 > Thả một khối nước đá ở 0 °C vào 400 g nước ở 21 °C. Khi cân bằng, nước đá vừa tan hết và hệ ở 0 °C. Bỏ qua trao đổi nhiệt với bên ngoài. Cho $c = 4200$ J/kg.K, $\lambda = 3,36.10^5$ J/kg. Khối lượng nước đá là bao nhiêu gam?
 # 105 | g
 = $m\lambda = 0,4.4200.21 = 35\,280$ J, suy ra $m = \dfrac{35\,280}{3,36.10^5} = 0,105$ kg = 105 g.
@@ -156,7 +156,7 @@ S Do bỏ qua nhiệt truyền ra bình và môi trường, giá trị đo đư�
 = $mgh = mc\,\Delta t$, suy ra $\Delta t = \dfrac{gh}{c} = \dfrac{10.84}{4200} = 0,2$ °C.
 > Ấm điện công suất 1000 W đun 1 kg nước từ 25 °C đến 100 °C mất 350 s. Cho $c = 4200$ J/kg.K. Hiệu suất của ấm là bao nhiêu phần trăm?
 # 90 | %
-= $H = \dfrac{mc\,\Delta t}{P\tau} = \dfrac{315\,000}{350\,000} = 90\%$.
+= Nước nhận nhiệt lượng $mc\,\Delta t = 1.4200.75 = 315\,000$ J, ấm tiêu thụ điện năng $P\tau = 1000.350 = 350\,000$ J. Hiệu suất là $H = \dfrac{315\,000}{350\,000} = 90\%$.
 `,
 khi: String.raw`
 
@@ -251,7 +251,7 @@ khi: String.raw`
 - 28,2 L.
 - 4,5 L.
 - 7,0 L.
-= $V_2 = V_1\dfrac{T_2}{T_1} = 6.\dfrac{400}{300} = 8$ L.
+= Áp suất không đổi nên thể tích tỉ lệ thuận với nhiệt độ tuyệt đối. Nhiệt độ tăng từ 300 K lên 400 K nên $V_2 = V_1\dfrac{T_2}{T_1} = 6.\dfrac{400}{300} = 8$ L.
 ? [VD] Khí trong một bình kín có áp suất $3,0.10^5$ Pa ở 27 °C. Coi thể tích bình không đổi. Áp suất khí ở 47 °C là
 + $3,2.10^5$ Pa.
 - $5,2.10^5$ Pa.
@@ -263,7 +263,7 @@ khi: String.raw`
 - 11,1 mol.
 - 2,0 mol.
 - 0,5 mol.
-= $n = \dfrac{pV}{RT} = \dfrac{10^5.24,93.10^{-3}}{8,31.300} = 1$ mol.
+= Đổi 24,93 L = $24,93.10^{-3}$ m³ và 27 °C = 300 K. Từ $pV = nRT$ suy ra $n = \dfrac{pV}{RT} = \dfrac{10^5.24,93.10^{-3}}{8,31.300} = 1$ mol.
 ? [VD] Tốc độ căn quân phương của phân tử oxygen (M = 32 g/mol) ở 300 K xấp xỉ bằng
 + 483 m/s.
 - 279 m/s.
@@ -310,7 +310,7 @@ D Đun nóng khí đến 327 °C thì áp suất tăng gấp đôi. | $T$ tăng 
 = $T_2 = T_1\dfrac{p_2V_2}{p_1V_1} = 300.\dfrac{16}{8} = 600$ K, tức là 327 °C.
 > Động năng tịnh tiến trung bình của phân tử khí lí tưởng ở 400 K là $x.10^{-21}$ J. Lấy $k = 1,38.10^{-23}$ J/K. Tìm $x$ (làm tròn đến hai chữ số sau dấu phẩy).
 # 8,28 |
-= $\overline{E_đ} = 1,5.1,38.10^{-23}.400 = 8,28.10^{-21}$ J.
+= Động năng tịnh tiến trung bình chỉ phụ thuộc nhiệt độ: $\overline{E_đ} = \dfrac{3}{2}kT = 1,5.1,38.10^{-23}.400 = 8,28.10^{-21}$ J. Vậy $x = 8,28$.
 `,
 tu: String.raw`
 
@@ -398,31 +398,31 @@ tu: String.raw`
 - 0,35 N.
 - 0,40 N.
 - 20 N.
-= $F = BIL\sin\alpha = 0,4.5.0,2.0,5 = 0,2$ N.
+= Dây hợp với đường sức từ góc 30° nên lực từ là $F = BIL\sin\alpha = 0,4.5.0,2.\sin 30^\circ = 0,2$ N.
 ? [VD] Khung dây phẳng một vòng diện tích 100 cm² đặt trong từ trường đều $B = 0,5$ T. Góc giữa $\vec{B}$ và pháp tuyến của khung là 60°. Từ thông qua khung là
 + 2,5 mWb.
 - 4,3 mWb.
 - 5,0 mWb.
 - 25 mWb.
-= $\Phi = BS\cos\alpha = 0,5.10^{-2}.0,5 = 2,5.10^{-3}$ Wb.
+= Đổi 100 cm² = $10^{-2}$ m². Góc giữa $\vec{B}$ và pháp tuyến là 60° nên $\Phi = BS\cos\alpha = 0,5.10^{-2}.0,5 = 2,5.10^{-3}$ Wb, tức là 2,5 mWb.
 ? [VD] Cuộn dây 100 vòng có từ thông qua mỗi vòng giảm đều từ 6 mWb về 0 trong 0,02 s. Suất điện động cảm ứng trong cuộn dây có độ lớn
 + 30 V.
 - 0,3 V.
 - 12 V.
 - 3,0 V.
-= $|e| = N\left|\dfrac{\Delta\Phi}{\Delta t}\right| = 100.\dfrac{6.10^{-3}}{0,02} = 30$ V.
+= Suất điện động cảm ứng bằng số vòng dây nhân với tốc độ biến thiên từ thông: $|e| = N\left|\dfrac{\Delta\Phi}{\Delta t}\right| = 100.\dfrac{6.10^{-3}}{0,02} = 30$ V.
 ? [VD] Dòng điện xoay chiều $i = 2\sqrt{2}\cos(100\pi t)$ (A) có cường độ hiệu dụng là
 + 2 A.
 - $2\sqrt{2}$ A.
 - 4 A.
 - $\sqrt{2}$ A.
-= $I = \dfrac{I_0}{\sqrt{2}} = \dfrac{2\sqrt{2}}{\sqrt{2}} = 2$ A.
+= Cường độ cực đại là $I_0 = 2\sqrt{2}$ A. Cường độ hiệu dụng là $I = \dfrac{I_0}{\sqrt{2}} = \dfrac{2\sqrt{2}}{\sqrt{2}} = 2$ A.
 ? [VD] Máy biến áp lí tưởng có cuộn sơ cấp 2200 vòng, cuộn thứ cấp 120 vòng. Đặt vào cuộn sơ cấp điện áp hiệu dụng 220 V thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là
 + 12 V.
 - 24 V.
 - 6 V.
 - 4,0 kV.
-= $U_2 = U_1\dfrac{N_2}{N_1} = 220.\dfrac{120}{2200} = 12$ V.
+= Điện áp ở hai đầu mỗi cuộn dây tỉ lệ với số vòng dây: $U_2 = U_1\dfrac{N_2}{N_1} = 220.\dfrac{120}{2200} = 12$ V.
 
 ! Đặt điện áp $u = 220\sqrt{2}\cos(100\pi t)$ (V) vào hai đầu điện trở $R = 110\ \Omega$.
 D Điện áp hiệu dụng là 220 V. | $U = \dfrac{U_0}{\sqrt{2}} = 220$ V.
@@ -447,13 +447,13 @@ S Khi mặt phẳng khung vuông góc với $\vec{B}$, suất điện động c�
 
 > Đoạn dây dài 10 cm mang dòng điện 2 A đặt vuông góc với từ trường đều, chịu lực từ 0,06 N. Độ lớn cảm ứng từ là bao nhiêu tesla?
 # 0,3 | T
-= $B = \dfrac{F}{IL} = \dfrac{0,06}{2.0,1} = 0,3$ T.
+= Dây vuông góc với từ trường nên $F = BIL$. Suy ra $B = \dfrac{F}{IL} = \dfrac{0,06}{2.0,1} = 0,3$ T.
 > Khung dây hình chữ nhật 20 cm × 30 cm, một vòng, đặt trong từ trường đều 0,5 T. Vectơ $\vec{B}$ hợp với **mặt phẳng khung** góc 30°. Từ thông qua khung có độ lớn bao nhiêu mWb?
 # 15 | mWb
 = Góc với pháp tuyến là 60°. $\Phi = 0,5.0,06.\cos 60° = 0,015$ Wb = 15 mWb.
 > Cuộn dây 500 vòng, diện tích mỗi vòng 40 cm², đặt vuông góc với từ trường đều. Cảm ứng từ giảm đều từ 0,3 T xuống 0,1 T trong 0,05 s. Suất điện động cảm ứng có độ lớn bao nhiêu vôn?
 # 8 | V
-= $|e| = 500.40.10^{-4}.\dfrac{0,2}{0,05} = 8$ V.
+= Đổi 40 cm² = $40.10^{-4}$ m². Cảm ứng từ giảm 0,2 T trong 0,05 s nên $|e| = NS\left|\dfrac{\Delta B}{\Delta t}\right| = 500.40.10^{-4}.\dfrac{0,2}{0,05} = 8$ V.
 > Đoạn dây dài 25 cm, khối lượng 10 g treo nằm ngang bằng hai sợi chỉ nhẹ trong từ trường đều 0,2 T có phương ngang, vuông góc với dây. Lấy $g = 10$ m/s². Để lực căng các sợi chỉ bằng 0, dòng điện qua dây phải có cường độ bao nhiêu ampe?
 # 2 | A
 = $BIL = mg$, suy ra $I = \dfrac{0,01.10}{0,2.0,25} = 2$ A.
@@ -477,7 +477,7 @@ hatnhan: String.raw`
 - 92.
 - 235.
 - 327.
-= $N = A - Z = 235 - 92 = 143$.
+= Số neutron bằng số khối trừ đi số proton: $N = A - Z = 235 - 92 = 143$.
 ? [NB] Hai hạt nhân đồng vị có cùng
 + số proton nhưng khác số neutron.
 - số neutron nhưng khác số proton.
@@ -537,7 +537,7 @@ hatnhan: String.raw`
 - $\nuc{222}{90}{Th}$
 - $\nuc{226}{89}{Ac}$
 - $\nuc{230}{90}{Th}$
-= $A = 226 - 4 = 222$; $Z = 88 - 2 = 86$.
+= Phóng xạ α phát ra hạt nhân $\nuc{4}{2}{He}$. Theo định luật bảo toàn số khối và điện tích, hạt nhân con có $A = 226 - 4 = 222$ và $Z = 88 - 2 = 86$, tức là $\nuc{222}{86}{Rn}$.
 ? [TH] Hình bên là đồ thị tỉ lệ số hạt nhân còn lại theo thời gian của một chất phóng xạ. Chu kì bán rã của chất này là
 @ phanra
 + 4 ngày.
@@ -568,13 +568,13 @@ hatnhan: String.raw`
 - $9.10^{16}$ J.
 - $3.10^{5}$ J.
 - $4,5.10^{13}$ J.
-= $E = mc^2 = 10^{-3}.9.10^{16} = 9.10^{13}$ J.
+= Đổi 1 g = $10^{-3}$ kg. Theo hệ thức Einstein, $E = mc^2 = 10^{-3}.9.10^{16} = 9.10^{13}$ J.
 ? [VD] Polonium 210 có chu kì bán rã 138 ngày. Hằng số phóng xạ của nó xấp xỉ
 + $5,8.10^{-8}$ s⁻¹.
 - $5,0.10^{-3}$ s⁻¹.
 - $8,4.10^{-8}$ s⁻¹.
 - $1,4.10^{-6}$ s⁻¹.
-= $\lambda = \dfrac{\ln 2}{T} = \dfrac{0,693}{138.86\,400} \approx 5,8.10^{-8}$ s⁻¹.
+= Chu kì bán rã đổi ra giây là $T = 138.86\,400$ s. Hằng số phóng xạ là $\lambda = \dfrac{\ln 2}{T} = \dfrac{0,693}{138.86\,400} \approx 5,8.10^{-8}$ s⁻¹.
 
 ! Cho phản ứng $\nuc{2}{1}{H} + \nuc{3}{1}{H} \to \nuc{4}{2}{He} + \nuc{1}{0}{n}$. Khối lượng các hạt lần lượt là 2,01355 u; 3,01550 u; 4,00150 u; 1,00866 u. Lấy 1 u = 931,5 MeV/c².
 D Đây là phản ứng nhiệt hạch. | Hai hạt nhân nhẹ tổng hợp thành hạt nhân nặng hơn.
@@ -599,7 +599,7 @@ D Độ hụt khối của $\nuc{4}{2}{He}$ xấp xỉ 0,0304 u. | $\dfrac{28,3}
 
 > Hạt nhân $\nuc{60}{27}{Co}$ có bao nhiêu neutron?
 # 33 | neutron
-= $N = 60 - 27 = 33$.
+= Số neutron bằng số khối trừ đi số proton: $N = A - Z = 60 - 27 = 33$.
 > Sodium 24 có chu kì bán rã 15 giờ. Sau bao nhiêu giờ thì số hạt nhân sodium 24 còn lại bằng 1/16 số hạt ban đầu?
 # 60 | giờ
 = $\dfrac{1}{16} = 2^{-4}$ nên $t = 4T = 60$ giờ.
